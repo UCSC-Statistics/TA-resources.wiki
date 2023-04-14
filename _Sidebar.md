@@ -3,6 +3,10 @@
 Data-Driven Documents
 =====================
 
+### Introduction
+- [[Purpose of the manual]]
+- [[Overview of the role of teaching assistants in the Department of Statistics]]
+- [[Importance of effective and inclusive teaching practices]]
 - [[Home]]
 - [Introduction](https://observablehq.com/@d3/learn-d3)
 - [Examples](https://observablehq.com/@d3/gallery)
