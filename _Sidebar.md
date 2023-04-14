@@ -13,6 +13,25 @@ Data-Driven Documents
 - [[Tutorials]]
 - [[Plugins]]
 
+### Preparing for the Quarter
+- [[Signing your contract]]
+- [[Expected number of hours of work and planning ahead]]
+- [[Familiarizing oneself with the course syllabus and Canvas page]]
+- [[Understanding the learning outcomes from the course]]
+
+
+### Courses 
+- [[STAT 5]]
+- [[STAT 7]]
+- [[STAT 17]]
+- [[STAT 131]]
+- [[STAT 132]]
+- [[STAT 80A]]
+- [[STAT 80B]]
+- [[STAT 7L]]
+- [[Others]]
+
+
 ### Help
 - [Stack Overflow](https://stackoverflow.com/questions/tagged/d3.js)
 - [Slack](https://d3js.slack.com) ([Invite](https://d3-slackin.herokuapp.com/))
