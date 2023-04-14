@@ -1,4 +1,4 @@
-[[[https://www.google.com/url?sa=i&url=https%3A%2F%2Fbels.soe.ucsc.edu%2F&psig=AOvVaw2SJp0vMbMNr9Z-u04YRcux&ust=1681533497257000&source=images&cd=vfe&ved=0CBAQjRxqFwoTCIja8MnGqP4CFQAAAAAdAAAAABAD|alt="D3js Logo"|height=210px|width=210px]]](https://d3js.org)
+[[[https://d3js.org/logo.svg|alt="D3js Logo"|height=210px|width=210px]]](https://d3js.org)
 
 UCSC Statistics TA Wiki
 =====================
