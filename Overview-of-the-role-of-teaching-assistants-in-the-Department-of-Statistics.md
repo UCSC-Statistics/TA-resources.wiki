@@ -8,6 +8,4 @@ Most of the statistics courses here are composed of two components which are the
 
  In particular, discussion sections and office hours can serve as an extremely valuable resource for students to support their learning and success. If a class has a discussion sections, there are multiple ones with about 5 to 35 students enrolled (a comparatively small subset to lecture). TA's are expected to lead at least one section, and depending on the class, could even lead up to three (though this is very unsual). Sections last for an hour. 
 
-Unlike a lecture where material is taught, the main purpose for holding a discussion section is to support a student's learning of the material. 
-
-The main objective for any TA is to ultimately support the learning and success for as many students as possible within a class. Running discussion sections and holding office hours 
+Your main objective as a TA is utilize the discussion sections as an educational environment to support the success and learning for as many students as possible. 
