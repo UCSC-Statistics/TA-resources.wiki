@@ -1,4 +1,4 @@
-[[[https://d3js.org/logo.svg|alt="D3js Logo"|height=210px|width=210px]]](https://d3js.org)
+[[[https://commons.wikimedia.org/wiki/File:UC_Santa_Cruz_logo.svg|alt="D3js Logo"|height=210px|width=210px]]](https://d3js.org)
 
 UCSC Statistics TA Wiki
 =====================
