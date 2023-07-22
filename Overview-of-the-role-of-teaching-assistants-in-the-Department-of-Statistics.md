@@ -10,4 +10,4 @@ Most of the statistics courses here are composed of two components which are the
 
 ### Role as a TA
 
-Your primary objective as a TA is to utilize the discussion sections as an educational environment to support the success and learning in the most effective way that you can. Despite these sections only lasting for an hour long, there is so much value that you can add to a student's educational experience through your knowledge, expertise, and passion for statistics. 
+Your primary objective as a TA is to utilize the discussion sections as an educational environment to support the success and learning in the most effective way that you can. Despite these sections only lasting for an hour long, there is so much value that you can add to a student's educational experience through your knowledge, expertise, and passion for statistics. The smaller classroom sizes places a good opportunity for you to answer questions, address any concerns, help students practice, review material, and foster a learning community to help students succeed. 
