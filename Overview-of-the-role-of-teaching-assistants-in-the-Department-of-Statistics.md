@@ -4,4 +4,4 @@ Your role as a TA for the statistical science department is incredibly impactful
 
 ### Lectures vs Discussions
 
-Most of the statistics courses here are composed of two components which are lecture and discussion. Lectures generally follow a traditional format where students receive conceptual information about a subject by listening to an instructor and taking notes. Here, learning tends to be more passive due to the number of students that are in the class and time constraints. Usually the objective of a lecture is to provide exposure to the learning outcomes. This implies that 
+Most of the statistics courses here are composed of two components which are lecture and discussion. Lectures generally follow a traditional format where students receive conceptual information about a subject by listening to an instructor and taking notes. Here, learning tends to be more passive due to the number of students that are in the class and time constraints. Usually the objective of a lecture is to provide exposure to the learning outcomes. Thus, it is essential that students spend enough time outside of lectures to learn the material. 
