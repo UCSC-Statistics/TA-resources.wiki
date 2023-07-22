@@ -1,1 +1,1 @@
-Your role as a TA for the statistical science department is incredibly impactful to the UCSC community. Students from many majors
+Your role as a TA for the statistical science department is incredibly impactful to the UCSC community. Since statistics courses are required  either as part of a major or towards the statistical reasoning (SR) general education requirement, pretty much every student has to take a statistics class at some point. 
