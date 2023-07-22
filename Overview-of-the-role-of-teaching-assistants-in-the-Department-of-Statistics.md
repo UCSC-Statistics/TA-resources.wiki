@@ -1,1 +1,1 @@
-TA's serve an incredibly important and impactful role to the UCSC community. 
+Your role as a TA for the statistical science department is incredibly impactful to the UCSC community. Students from many majors
