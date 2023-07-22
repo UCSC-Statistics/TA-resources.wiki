@@ -1,4 +1,4 @@
-[[[https://commons.wikimedia.org/wiki/File:The_University_of_California_1868_UCSC.svg|alt="D3js Logo"|height=512px|width=512px]]](https://d3js.org)
+[[[https://upload.wikimedia.org/wikipedia/commons/5/53/The_University_of_California_1868_UCSC.svg|alt="D3js Logo"|height=512px|width=512px]]](https://d3js.org)
 
 UCSC Statistics TA Wiki
 =====================
