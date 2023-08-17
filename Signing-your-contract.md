@@ -1,1 +1,17 @@
-Before officially taking on an assignment, TA's are e-mailed an appointment offer letter along with a description of duty. 
+# Appointment Offer Letter E-mail
+
+After submitting your application, you will receive an e-mail appointment offer letter by the department advisor if you have been selected a few weeks before the start of the quarter. You can officially accept an assigned TA position by responding "yes" to the e-mail. Below is an example from Winter 2022 of what the notice could look like:
+
+```
+Hi ________,
+
+Please find attached your official TA appointment offer letter for Winter 2023 and description of duties form. Let us
+know if you accept this position by Friday, December 2, 2022. A reply to this email accepting or declining the
+appointment is sufficient notification.
+
+Before you can begin work you are required to meet with the instructor to go over your specific duties and complete
+the TA/Instructor checklist. This document must be signed by both you and the instructor (or faculty supervisor, if
+the course is taught by a GSI).
+
+Please let us know if you have any questions.
+```
