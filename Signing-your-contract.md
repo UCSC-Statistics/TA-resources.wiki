@@ -1,0 +1,1 @@
+Before officially taking on an assignment, TA's are e-mailed an appointment offer letter along with a description of duty. 
