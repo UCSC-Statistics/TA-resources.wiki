@@ -15,3 +15,7 @@ the course is taught by a GSI).
 
 Please let us know if you have any questions.
 ```
+
+# Description of Duties
+
+Once you accept a TA assignment, the next step is to reach out to the instructor about your duties if they have not done so already. Typically, instructors will schedule a meeting with all of the TA's for the class for this purpose.
