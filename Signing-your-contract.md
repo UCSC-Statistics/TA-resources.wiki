@@ -18,7 +18,7 @@ Please let us know if you have any questions.
 
 # Description of Duties
 
-Once you accept your TA assignment, the next step is to reach out to the instructor about your duties if they have not done so already. Typically instructors will schedule a meeting with all of the TA's so that you can ask various questions and get to know the teaching team before the quarter starts. 
+Once you accept your TA assignment, the next step is to reach out to the instructor about your duties if they have not done so already. Typically instructors will schedule a meeting with all of the TA's so that you can ask various questions and get to know the teaching team before the quarter starts. If you have any particular concerns about being able to fulfill any of the duties or require any special accommodations it is important to inform the instructor.
 
 After discussing your duties with the instructor, you will need to initiate a DocuSign of a TA Instructor checklist acknowledging your agreed upon duties. The link to this form can be found in your appointment letter e-mail or here: https://grad.soe.ucsc.edu/ta#ta-instructor-checklist. Below is an example of a blank description of duties form:
 
