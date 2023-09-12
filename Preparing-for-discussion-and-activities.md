@@ -21,4 +21,69 @@ Before you start planning for your section, you should always review the course 
 
 	Make sure that you can solve any of the assigned problems (especially ones that the instructor wants you to cover during section). These problems may appear easy at first glance, but there may be some details that could cause you to stumble if you're not prepared. It can also be very difficult to explain a problem or answer a question if it is something that you haven't seen before. Solving problems before-hand will help your section run more smoothly by building more confidence to walk-through any exercises and answer student's questions. 
 	
-To be continued...
+[Insert expected time for above steps here]
+	
+### Backwards Learning Design Framework
+
+### Introduction
+
+After reviewing the course material, the next step is to synthesize everything into a plan for your discussion section. Again, the framing of your plan should be based on how you can best support the students success in the class as a TA. However, even with this goal in mind, planning for section can seem quite intimidating because of the amount of material that you have to work with. Therefore, following a general framework is crucial for efficiently and effectively planning a section. The backwards learning design framework aligns well with these goals. 
+
+#### Backwards Learning Design Framework
+
+The backwards learning design framework is a lesson planning approach that primarily focuses on the student's learning and understanding of the material. This is achieved by encouraging more intentionality with the design process centered around desired learning outcomes as a foundation. As a result, incoporating the backwards learning design framework in your sections will guide you in supporting what students need to learn in order to succeed.
+
+Here are the three main stages to the backwards learning design framework:
+
+1. Identify desired learning outcomes and results
+
+2. Determining assessment and evidence of learning outcomes.
+
+3. Planning activities and learning experiences for instruction.
+
+
+
+The following section will cover all three of these stages in detail.
+
+
+### Identify desired learning outcomes and results
+
+#### Stage 1 - Identifying desired learning outcomes and results
+
+In this first stage, your goal is to identify the most important learning outcomes that students should know in order for them to succeed in the class. The main challenging in this process lies in determining what they are. After all, there are seemingly many different outcomes that can be important!
+
+This is where all of your preparation from earlier comes into play. After reviewing the material from the recent lectures, revisiting examples, and solving the assigned problems, you should at least notice certain concepts in particular that are more emphasized over others. This can stand out in many different ways. 
+
+Chances are a learning outcome is important if:
+
+- It appears in multiple homework problems or examples
+- More time and detail was devoted to covering it in lecture compared to other concepts
+- The instructor explicity mentions students should know it during class 
+
+Instructors tend to base their test questions on these concepts. 
+
+##### Priortizing Learning Outcomes
+
+It is common to discover many potetially important learning outcomes for students. However in most cases, it is simply not feasible to cover every single one within an hour long section. This means that you will need to priortize the most important ones. 
+
+Prioritization of learning outcomes can be categorized into three layers:
+
+###### Layer 1 - What are the ideas and understandings that are essential for participants to learn?
+- These are the "big picture" ideas that are foundational towards achieving overall learning outcomes in the course. They touch upon themes that occur throughout the course and are essential for students to know so that they can follow along. You can view this as the "baseline knowledge" required for solving problems and applying methods.
+
+[Note about how students should already be at this level. Don't spend too much time going over the big ideas]
+
+###### Layer 2 - What are techniques and methods for solving problems that students should know? 
+- Think about how students should be expected to apply their knowledge from the first layer. Are there are certain methods and/or problems that students should know how to solve? Prioritize problems that are more straightforward and effectively highlight they key methods they should be good at. Focusing on problems that are overly sophisticated can distract students and make it difficult to see the forest from the trees. 
+
+###### Layer 3 - What are some learning outcomes that are worth being familiar with? 
+- This layer contains all of the learning outcomes that may be helpful to review during a section. They can be thought of as more sophisticated concepts that could be seen on an exam as a standalone part. It is generally not a good idea to cover these learning outcomes until students are already proficient with the first two layers. 
+
+
+A helpful framing for prioritizing learning outcomes is to imagine yourself as a student in the class. If you had limited time to study for an exam or quiz in this class, what are some concepts that are absolutely essential to know for doing well?  
+
+#### Stage 2 - Determining assessment and evidence of learning outcomes
+
+
+#### Stage 3 - Planning activities and learning experiences for instruction
+
