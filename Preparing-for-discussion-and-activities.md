@@ -82,8 +82,32 @@ Prioritization of learning outcomes can be categorized into three layers:
 
 A helpful framing for prioritizing learning outcomes is to imagine yourself as a student in the class. If you had limited time to study for an exam or quiz in this class, what are some concepts that are absolutely essential to know for doing well?  
 
+[Add section on concept maps]
+
 #### Stage 2 - Determining assessment and evidence of learning outcomes
 
+With the desired learning goals identified, the next stage of the backwards learning process involves recognizing whether a student has attained their goals. 
 
-#### Stage 3 - Planning activities and learning experiences for instruction
+Below are some questions to consider for evidence of students achieving learning outcomes:
+
+- How can I tell if students are attaining learning outcomes? Will this evidence provide me with a lot of insight about how much students are learning? 
+- Does the evidence align well with desired learning goals? 
+- Is this evidence also transparent to students? Will they be able to understand where their understanding lies with respect to learning goals?
+
+Evidence of learning is key information to have for TA because it gives you a sense where students are at in their knowledge. In addition, it's also provides a form of feedback that helps you understand how effective you are as a TA and how to best support students in achieving their goals. This evidence should also be transparent to students as well. You want students to be aware about where they are positioned with respect to achieving their goals. This is important so that they understand which areas they need to improve upon and also helps instill confidence. 
+
+It is important to implement assessments that address the three point above. Below are some methods you can incorporate into your sections.
+
+###### Method for assessing learning outcomes
+
+- Create quizzes with questions that test on learning outcomes
+- Asking key questions
+- Having students elaborate on their thought procecss
+- Collaborative learning
+
+#### Stage 3 - Planning activies and learning experiences for instruction
+
+The final stage of the backwards learning design is where you synthesize the learning outcome and assessments into a teaching plan. 
+
+To be continued..
 
