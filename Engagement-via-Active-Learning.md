@@ -55,11 +55,9 @@ As a TA, you should incorporate active learning into your sections whenever poss
       * Monitor progress and offer support.
       * Be flexible with group compositions.
 
+* Making connections to past material
 
-
-Making connections to past material
-
-Statistics is a class that heavily relies on building upon previous concepts in order to establish newer concepts. 
-Instead of treating a new concept as it’s own topic, relate the material to what students have already learned. This makes it much easier for students to retain information. A questions is that you can ask to help students draw connections
-Example:
-Remember ________? This new idea: is closely related to _________ but  expands upon _______ by…
+  * Statistics is a class that heavily relies on building upon previous concepts in order to establish newer concepts. 
+  * Instead of treating a new concept as it’s own topic, relate the material to what students have already learned. This makes it much easier for students to retain information. A questions is that you can ask to help students draw connections
+  * Example:
+    * Remember ________? This new idea: is closely related to _________ but  expands upon _______ by…
