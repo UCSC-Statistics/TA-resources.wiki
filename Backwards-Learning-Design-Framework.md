@@ -59,12 +59,12 @@ A helpful framing for prioritizing learning outcomes is to imagine yourself as a
 ## _Stage 2_ - Determining assessment and evidence of learning outcomes
 With the desired learning goals identified, the next stage of the backwards learning process involves recognizing whether a student has attained their goals.
 
-Below are some questions to consider for evidence of students achieving learning outcomes:
+Below are some questions to consider for **evidence** of students achieving learning outcomes:
 * How can I tell if students are attaining learning outcomes? Will this evidence provide me with a lot of insight about how much students are learning?
 * Does the evidence align well with desired learning goals?
 * Is this evidence also transparent to students? Will they be able to understand where their understanding lies with respect to learning goals?
 
-Some key qualities of effective evidence that will help you understand if students are achieving their learning goals are: 
+Some key qualities of effective **evidence** that will help you understand if students are achieving their learning goals are: 
 * Alignment with Learning Goals:
   * Evidence being considered needs to align directly with the designed learning goals. 
   * It should be a true reflection of what you aim for students to learn and achieve. 
@@ -73,21 +73,21 @@ Some key qualities of effective evidence that will help you understand if studen
 Understanding student performance helps you provide the appropriate support. 
 * Transparency for Students:
 
-Evidence should also be clear to students so that they understand how they are progressing in relation to their goals. 
+**Evidence** should also be clear to students so that they understand how they are progressing in relation to their goals. 
 This empowers students to be more accountable for their learning  by helping them recognize areas of strength and pinpointing any room for improvement. 
 Evidence of learning is key information to have for TA because it gives you a sense where students are at in their knowledge. In addition, it also provides a form of feedback that helps you understand how effective you are as a TA and how to best support students in achieving their goals. This evidence should also be transparent to students as well. You want students to be aware about where they are positioned with respect to achieving their goals. This is important so they understand which areas they need to improve upon and also helps instill confidence.
 
 You can employ various strategies in your sections to assess whether students are achieving their learning outcomes. Some prominent methods include:
-* Questioning Techniques: 
-Pose questions directly related to the learning outcomes.
-* Conceptual Explanations: 
-Encourage students to explain concepts, methods, and theories in their own words. 
-* Peer Teaching: 
-Allow students to teach the material to their classmates. 
-* Independent Problem Solving: 
-Give time for students to work through related problems on their own. 
-* Exit Tickets: 
-At the end of your section, ask students to submit a brief response to a question or provide feedback to see what was understood and how much they learned. 
+* **Questioning Techniques**: 
+  * Pose questions directly related to the learning outcomes.
+* **Conceptual Explanations**: 
+  * Encourage students to explain concepts, methods, and theories in their own words. 
+* **Peer Teaching**: 
+  * Allow students to teach the material to their classmates. 
+* **Independent Problem Solving**: 
+  * Give time for students to work through related problems on their own. 
+* **Exit Tickets**: 
+  * At the end of your section, ask students to submit a brief response to a question or provide feedback to see what was understood and how much they learned. 
 
 **Example**: Hypothesis Testing
 Questioning Techniques: Pose questions directly related to the steps of hypothesis testing, such as "What is the null hypothesis in this scenario?" or "How do we calculate the p-value here?"
