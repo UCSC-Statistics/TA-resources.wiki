@@ -43,7 +43,7 @@ As a TA, you should incorporate active learning into your sections whenever poss
     * Integrate review sessions.
     * Encourage student participation.
     * Apply concepts cumulatively.
-* Collaborative Learning:
+* **IV. Collaborative Learning**:
   * Providing opportunities for students to explain the concepts in their own words and teaching the material. 
   * Group work is simple but works amazingly well for this purpose! 
   * Place students into relatively small groups (generally 2 - 4) and have them discuss material and solve problems together. The closely knit nature of group work can be effective for getting students to feel included. It also presents a great opportunity for students to teach and learn from each other in a low stakes environment. 
@@ -54,7 +54,7 @@ As a TA, you should incorporate active learning into your sections whenever poss
       * Monitor progress and offer support.
       * Be flexible with group compositions.
 
-* **IV. Making connections to past material**
+* **V. Making connections to past material**
 
   * Statistics is a class that heavily relies on building upon previous concepts in order to establish newer concepts. 
   * Instead of treating a new concept as it’s own topic, relate the material to what students have already learned. This makes it much easier for students to retain information. A questions is that you can ask to help students draw connections
