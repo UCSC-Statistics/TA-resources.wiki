@@ -15,27 +15,26 @@ There is substantial evidence supporting the effectiveness of active learning in
 
 As a TA, you should incorporate active learning into your sections whenever possible. This means providing opportunities for students to interact with the material rather than having them passively listen to you. There are many ways to promote active learning with your students. Here are some elements of active learning that you can try to embed into your sections:
 
-* Relevance to Everyday Life
+* **I. Relevance to Everyday Life**
   * Relate learning outcomes to real life scenarios. This helps students see the purpose of what they are learning and how it is used to solve real world problems.
-* Stimulating Inquiries
+* **II. Stimulating Inquiries**
   * Ask open ended questions that require more than memorization to be able to answer. 
   * Testing a student’s knowledge by asking them questions is a great method for recalling information. Students are often misled into thinking that they know the material because they can follow along.
   * The act of recalling promotes reinforcing declarative knowledge, which requires a lot more understanding than just listening. 
-  vAim to questions in a way that addresses the key learning outcomes that also tests true understanding and not just memorization.
-
-**Examples** of questions or prompts you can ask include:
-* Why is _______ true?
-* What is the next step?
-* How would you start approaching this problem? 
-* How does this relate to _______?
-* Can you describe in your own words what _______ means?
-* What are some examples of ________?
-* Identify the key words/phrases that are important to start this problem
-* Could you explain the process for how you would first approach this problem?
+  * Aim to questions in a way that addresses the key learning outcomes that also tests true understanding and not just memorization.
+  * **Examples** of questions or prompts you can ask include:
+    * Why is _______ true?
+    * What is the next step?
+    * How would you start approaching this problem? 
+    * How does this relate to _______?
+    * Can you describe in your own words what _______ means?
+    * What are some examples of ________?
+    * Identify the key words/phrases that are important to start this problem
+    * Could you explain the process for how you would first approach this problem?
 
 **Note**: Pick two questions or prompts and use them in your next section to encourage active participation and deeper understanding!
 
-* **Building Connections**: 
+* **III. Building Connections**: 
   * Statistics concepts build directly upon each other. Upon presenting a problem, tie it to a previous concept they have learned. 
   * **This step is crucial!** It might be one of the most important strategies to help students connect ideas and build a deeper understanding. By consistently linking new material to previously covered concepts, you reinforce learning and help students see the bigger picture of how different topics interrelate.
   * How?
@@ -55,7 +54,7 @@ As a TA, you should incorporate active learning into your sections whenever poss
       * Monitor progress and offer support.
       * Be flexible with group compositions.
 
-* Making connections to past material
+* **IV. Making connections to past material**
 
   * Statistics is a class that heavily relies on building upon previous concepts in order to establish newer concepts. 
   * Instead of treating a new concept as it’s own topic, relate the material to what students have already learned. This makes it much easier for students to retain information. A questions is that you can ask to help students draw connections
