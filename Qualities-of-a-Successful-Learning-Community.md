@@ -6,7 +6,7 @@ To build a learning community, it is helpful to envision what a successful commu
 * **TA Support**
   * As a TA, your investment into the student’s learning should be clear to them. 
   * Students should be able to recognize that you’re willing to support and help them as a TA, and that you care about their success and problems.
-* **Involvement **
+* **Involvement**
   * Students should participate in any activities, discussion and group work. It is important that they are involved so that they can contribute to the class and feel a sense of value.
 * **Investigation**
   * There should be opportunities in your sections for students to investigate a problem and think about solutions by themselves.
