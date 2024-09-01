@@ -3,6 +3,8 @@
 UCSC Statistics TA Wiki
 =====================
 
+- [[Home]]
+
 ### Introduction
 - [[Our Role]]
 - [[Importance of inclusive TAing]]
