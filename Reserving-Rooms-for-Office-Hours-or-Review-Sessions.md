@@ -2,7 +2,7 @@ As a TA, you have several options for reserving rooms to conduct office hours or
 
 * **Using Your Office**:
   * Typically, TAs can use their own office to hold office hours.
-* Reserving a TA Office Hours Room:
+* **Reserving a TA Office Hours Room**:
   * You can reserve a room specifically designated for TA office hours. Visit: grad.soe.ucsc.edu/ta-office-hours
 * **Reserving Other Rooms**:
   * Not everyone knows, but you can also reserve other rooms around campus which may offer better amenities such as windows, media utilities, and more convenient locations.
