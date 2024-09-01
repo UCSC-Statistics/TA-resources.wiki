@@ -5,7 +5,7 @@ stat-gra@ucsc.edu
 ### Accepting Contract
 
 * Submit Your Application: 
-* * Every quarter you will receive an email letting you know that you can apply  for the TA position.
+  * Every quarter you will receive an email letting you know that you can apply  for the TA position.
 * Receive Appointment Offer Letter:
 * If selected, you will receive an email from the department advisor.
 * This email will arrive a few weeks before the start of the quarter.
