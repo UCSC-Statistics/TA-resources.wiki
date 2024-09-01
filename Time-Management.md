@@ -45,3 +45,27 @@ Here’s a **general draft** of how to distribute time during a typical one-hour
 * Regularly seek feedback from your students on the pace and structure of the section to make necessary adjustments.
 
 
+
+## Lesson Planning Summary
+1. Review Class Material
+  * Note recent concepts and problem types covered in class.
+  * Identify areas where students have shown difficulty.
+2. Identify Key Learning Outcomes
+  * Prioritize the most important concepts for student understanding.
+  * Determine critical learning objectives for the section.
+3. Plan for Evidence of Learning
+  * Decide on questions that will measure student comprehension.
+  * Ensure a mix of conceptual, procedural, and application-based questions.
+4. Select and Organize Problems
+  * Choose problems that align with key learning outcomes.
+  * Ensure a range of difficulty and comprehensive coverage of concepts.
+5. Estimate Time for Each Activity
+  * Allocate time for each problem, including student participation and Q&A.
+  * Balance time to maintain engagement and cover all planned material.
+6. Refine the Lesson Plan
+  * Adjust based on estimated time and student needs.
+  * Be flexible in modifying the plan as required during the section.
+
+Below is an example of a basic learning plan developed during a STAT 200 activity last year:
+
+[Insert Image]
