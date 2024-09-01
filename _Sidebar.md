@@ -34,7 +34,6 @@ UCSC Statistics TA Wiki
 ### Discussion Sections
 - [[Overview: Discussion Sections]]
 - [[Planning and preparing for section]]
-- [[Preparing for Section]]
 - [[Backwards Learning Design Framework]]
 - [[Guidelines for Selecting Practice Problems]]
 - [[Time Management]]
