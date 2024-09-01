@@ -60,3 +60,25 @@ Succeeding in a statistics class comes down to practice, practice, practice.
 * Every time students work on activity, clearly define what you want for them to accomplish and how they should be working with their classmates.
 * Remind students that it is okay for them to ask questions if they are confused. Walk around and monitor for any group or students who need help. If you notice that you are receiving the same questions, address it to the entire class. All of these actions serve to show students that you care and will make them feel more comfortable about asking questions.
 * Pose practice problems to students by telling them to imagine that this was a problem on a quiz or an exam and see how well they would have done. This simple shift in thinking can help motivate students to participate at their best.
+
+
+
+## Lesson Planning Summary
+1. Review Class Material
+  * Note recent concepts and problem types covered in class.
+  * Identify areas where students have shown difficulty.
+2. Identify Key Learning Outcomes
+  * Prioritize the most important concepts for student understanding.
+  * Determine critical learning objectives for the section.
+3. Plan for Evidence of Learning
+  * Decide on questions that will measure student comprehension.
+  * Ensure a mix of conceptual, procedural, and application-based questions.
+4. Select and Organize Problems
+  * Choose problems that align with key learning outcomes.
+  * Ensure a range of difficulty and comprehensive coverage of concepts.
+5. Estimate Time for Each Activity
+  * Allocate time for each problem, including student participation and Q&A.
+  * Balance time to maintain engagement and cover all planned material.
+6. Refine the Lesson Plan
+  * Adjust based on estimated time and student needs.
+  * Be flexible in modifying the plan as required during the section.
