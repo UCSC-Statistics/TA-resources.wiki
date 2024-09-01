@@ -7,14 +7,17 @@ stat-gra@ucsc.edu
 * Submit Your Application: 
   * Every quarter you will receive an email letting you know that you can apply  for the TA position.
 * Receive Appointment Offer Letter:
-* If selected, you will receive an email from the department advisor.
-* This email will arrive a few weeks before the start of the quarter.
+  * If selected, you will receive an email from the department advisor.
+  * This email will arrive a few weeks before the start of the quarter.
 * Review the Description of Duties Form:
-* The email will include a Description of Duties form.
-* This form outlines all your designated duties as a teaching assistant.
-* Review this information carefully to understand your role and expectations.
+  * The email will include a Description of Duties form.
+  * This form outlines all your designated duties as a teaching assistant.
+  * Review this information carefully to understand your role and expectations.
 
 An example of what the form looks like is provided below:
 
+[Attach Image]
+
 You can officially accept an assigned TA position by responding "yes" to the e-mail. Make sure that the instructor is included in the response so that they are aware you accepted the offer. 
-Note: only one assignment is given and you are not allowed to decline the appointment in favor of an alternative (with the exception of an extenuating circumstance).
+
+**Note:** only one assignment is given and you are not allowed to decline the appointment in favor of an alternative (with the exception of an extenuating circumstance).
