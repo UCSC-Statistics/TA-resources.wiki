@@ -15,3 +15,5 @@ Many students are first generation and come from historically disadvantaged back
 Such practices also challenge students to think beyond their own experiences, promoting both personal and academic growth. Students learn to question, analyze, and synthesize information from various sources, which is essential for lifelong learning and personal development.
 
 As a TA, it is essential that you structure your teaching and discussion sections in a manner that promotes these values. In this guide, you will learn how this can be done through establishing a learning community and planning for your sections. 
+
+https://tlc.ucsc.edu/resources/
