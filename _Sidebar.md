@@ -12,41 +12,48 @@ UCSC Statistics TA Wiki
 
 
 ### Preparing for the Quarter
-- [[Signing your contract]]
-- [[Expected number of hours of work and planning ahead]]
-- [[Familiarizing oneself with the course syllabus and Canvas page]]
-- [[Understanding the learning outcomes from the course]]
+- [[Accepting Contract]]
+- [[Reaching out to Instructor Before the Quarter]]
+- [[Expected Number of Hours and Working Ahead]]
+- [[Familiarizing yourself with the course]]
 
 
-### Courses 
-- [[STAT 5]]
-- [[STAT 7]]
-- [[STAT 17]]
-- [[STAT 131]]
-- [[STAT 132]]
-- [[STAT 80A]]
-- [[STAT 80B]]
-- [[STAT 7L]]
-- [[Others]]
+### Canvas Basics
+- [[Overview]]
+- [[Course Syllabus]]
+- [[Preliminary Materials]]
 
+### Building rapport with the students, or how to successfully build a learning community
+- [[Starting a learning community]]
+- [[Qualities of a Successful Learning Community]]
+- [[Maintaining a learning community as a facilitator]]
+- [[Keeping students engaged]]
+- [[Ensure students stay on task]]
+- [[Showing students that they are valued]]
+- [[Expectations]]
 
 ### Discussion Sections
-- [[Building rapport with the students, or how to successfully build a learning community]]
-- [[Setting expectations and guidelines for behavior]]
-- [[Maintaining an inclusive and respectful learning environment]]
-- [[Preparing for discussion and activities]]
-- [[Effectively managing time during discussion]]
-- [[Facilitating discussions and activities effectively]]
-- [[Encouraging student participation and engagement]]
+- [[Planning and preparing for section]]
+- [[Preparing for Section]]
+- [[Backwards Learning Design Framework]]
+- [[Guidelines for Selecting Practice Problems]]
+- [[Time Management]]
+- [[Engagement via Active Learning]]
+- [[Promoting Metacognition]]
 
 ### Office Hours
-- [[Promoting office hours and emphasizing its importance to students.]]
-- [[Effectively helping students during office hours and making them feel welcome.]]
-- [[Utilizing Zoom features and technology (if office hours is remote) ]]
+- [[Promoting Office Hours]]
+- [[Advertising Office hours]]
+- [[Effectively helping students during office hours and making them feel welcome]
+- [[Reserving Rooms for Office Hours or Review Sessions]]
+- [[Comparing In-Person and Virtual Office Hours]]
+- [[Classroom Media Access and Equipment Instructions]]
+- [[Utilizing Zoom features and technology]]
+
 
 ### Communicating with the students 
-- [[Discord, Ed Discussion, Slack and others]]
-- [[How to manage difficult situations]]
+- [[Communication Platforms]]
+- [[Handling Difficult Conversations]]
 - [[Campus resources]]
 
 ### Grading and Providing Feedback
@@ -73,6 +80,9 @@ UCSC Statistics TA Wiki
 ### How to update this manual
 - [[Recap of the manual's main points]]
 - [[How to update this manual]]
+
+### Summary of this Wiki
+
 
 
 
