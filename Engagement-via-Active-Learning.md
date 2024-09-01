@@ -47,8 +47,8 @@ As a TA, you should incorporate active learning into your sections whenever poss
   * Providing opportunities for students to explain the concepts in their own words and teaching the material. 
   * Group work is simple but works amazingly well for this purpose! 
   * Place students into relatively small groups (generally 2 - 4) and have them discuss material and solve problems together. The closely knit nature of group work can be effective for getting students to feel included. It also presents a great opportunity for students to teach and learn from each other in a low stakes environment. 
-    * Caveat for STEM Classes: However, collaborative learning may or may not be suitable for STEM classes, particularly mathematics. Implementing group work in these settings can be challenging.
-    * **Considerations if implemented**:
+    * Caveat for STEM Classes: Collaborative learning may or may not be suitable for STEM classes, particularly mathematics. Implementing group work in these settings can be challenging.
+    * _Considerations if implemented_:
       * Assess class dynamics to determine suitability.
       * Provide clear instructions and objectives.
       * Monitor progress and offer support.
