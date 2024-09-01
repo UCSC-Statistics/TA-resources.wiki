@@ -4,7 +4,6 @@ UCSC Statistics TA Wiki
 =====================
 
 ### Introduction
-- [[Purpose of the manual]]
 - [[Overview of the role of teaching assistants in the Department of Statistics]]
 - [[Importance of effective and inclusive teaching practices]]
 
