@@ -25,7 +25,7 @@ ChatGPT can be a powerful tool to help you generate practice problems that align
 
 To ensure you get the best results from ChatGPT, use a detailed and specific prompt. Here’s a comprehensive template you can use as a starter:
 
-`Generate practice problems for an introductory statistics course on the topic of [specific topic]. The problem should be suitable for students with [level of understanding, e.g., beginner, intermediate, advanced or their background]** and should focus on [specific learning outcome or concept, e.g., understanding the null and alternative hypotheses, calculating p-values, interpreting test statistics]. The problem should include:`
+`Generate practice problems for an introductory statistics course on the topic of [specific topic]. The problem should be suitable for students with [level of understanding, e.g., beginner, intermediate, advanced or their background] and should focus on [specific learning outcome or concept, e.g., understanding the null and alternative hypotheses, calculating p-values, interpreting test statistics]. The problem should include:`
 
 `1. A clear and concise question.`
 
