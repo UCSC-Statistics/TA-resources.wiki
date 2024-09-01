@@ -21,8 +21,8 @@ UCSC Statistics TA Wiki
 - [[Course Syllabus]]
 - [[Preliminary Materials]]
 
-### Building rapport with the students, or how to successfully build a learning community
-- [[Overview: BUilding a Learning community]]
+### Building a learning community
+- [[Overview: Building a Learning community]]
 - [[Starting a learning community]]
 - [[Qualities of a Successful Learning Community]]
 - [[Maintaining a learning community as a facilitator]]
