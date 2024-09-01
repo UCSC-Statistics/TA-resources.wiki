@@ -1,6 +1,22 @@
 ## Introduction
 
-Your role as a TA for the statistical science department is incredibly impactful to the UCSC community. Since statistics courses are required  either as part of a major or towards the statistical reasoning (SR) general education requirement, pretty much every student has to take a statistics class at some point. As a result, the introductory statistics courses in our department are very typical classes that students enroll in. During some quarters, there can be as many as 350 students enrolled in one class. All of this means that as a TA, you will have the opportunity to make a positive impact to potentially hundreds of students.
+Your role as a TA for the Statistics Department is incredibly impactful to the UCSC community. Since statistics courses are required either as part of a major or towards the statistical reasoning (SR) general education requirement, virtually every student has to take a statistics class at some point. As a result you’ll have the opportunity to teach and interact with a large segment of the student population.
+
+https://jse.amstat.org/v10n3/garfield.html
+
+In this age of technology and abundance of data, statistical literacy is more important than ever. Through your teaching, you can make a positive impact to the students by instilling these skills which will help impact future generations. Becoming an effective TA requires care, effective management, clear communication skills, and the passion to share knowledge.  You’ll find that these same qualities will be helpful for: 
+
+### Professional Development
+Being a TA enhances your teaching, communication, leadership, and time management skills. This role builds a valuable skill set for both academic and non-academic careers, preparing you for future professional opportunities.
+
+### Identity as a Graduate Student
+As a TA, you gain a deeper understanding of your academic identity by balancing student and educator roles. This experience reinforces your commitment to your field and enriches your graduate journey.
+
+### Adopting New Perspectives
+Interacting with diverse students broadens your understanding and fosters an inclusive teaching approach. Adapting to different learning styles enhances your ability to connect with students and improves your overall teaching effectiveness.
+
+### Making a difference and inspiring students
+As a TA, you can significantly impact students' lives by fostering a supportive learning environment. Your enthusiasm and dedication can inspire a lasting passion for learning and contribute to students' academic and future success.	
 
 ### Lectures vs Discussions
 
