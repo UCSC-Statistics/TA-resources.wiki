@@ -9,7 +9,7 @@ UCSC Statistics TA Wiki
 
 
 ### Preparing for the Quarter
-- [[Overview]]
+- [[Overview: Preparing for the Quarter]]
 - [[Accepting Contract]]
 - [[Reaching out to Instructor Before the Quarter]]
 - [[Expected Number of Hours and Working Ahead]]
@@ -17,12 +17,12 @@ UCSC Statistics TA Wiki
 
 
 ### Canvas Basics
-- [[Overview]]
+- [[Overview: Canvas Basics]]
 - [[Course Syllabus]]
 - [[Preliminary Materials]]
 
 ### Building rapport with the students, or how to successfully build a learning community
-- [[Overview]]
+- [[Overview: BUilding a Learning community]]
 - [[Starting a learning community]]
 - [[Qualities of a Successful Learning Community]]
 - [[Maintaining a learning community as a facilitator]]
@@ -32,7 +32,7 @@ UCSC Statistics TA Wiki
 - [[Expectations]]
 
 ### Discussion Sections
-- [[Overview]]
+- [[Overview: Discussion Sections]]
 - [[Planning and preparing for section]]
 - [[Preparing for Section]]
 - [[Backwards Learning Design Framework]]
@@ -42,7 +42,7 @@ UCSC Statistics TA Wiki
 - [[Promoting Metacognition]]
 
 ### Office Hours
-- [[Overview]]
+- [[Overview: Office Hours]]
 - [[Promoting Office Hours]]
 - [[Advertising Office hours]]
 - [[Effectively helping students during office hours and making them feel welcome]
@@ -53,13 +53,13 @@ UCSC Statistics TA Wiki
 
 
 ### Communicating with the students 
-- [[Overview]]
+- [[Overview: Communicating with the students]]
 - [[Communication Platforms]]
 - [[Handling Difficult Conversations]]
 - [[Campus resources]]
 
 ### Grading and Providing Feedback
-- [[Overview]]
+- [[Overview: Grading]]
 - [[Understanding the grading criteria]]
 - [[GradeScope and Canvas resources]]
 - [[Providing constructive feedback to students]]
@@ -67,7 +67,7 @@ UCSC Statistics TA Wiki
 
 
 ### Communicating with the Professor
-- [[Overview]]
+- [[Overview: Communicating with the Professor]]
 - [[Maintaining open lines of communication]]
 - [[Teaching team meetings]]
 - [[Reporting on student progress and issues]]
@@ -75,7 +75,7 @@ UCSC Statistics TA Wiki
 - [[Dealing with difficult situations]]
 
 ### Professional Development
-- [[Overview]]
+- [[Overview: Professional Development]]
 - [[Seeking opportunities for professional development]]
 - [[Participating in training and workshops]]
 - [[Building a network of fellow teaching assistants]]
