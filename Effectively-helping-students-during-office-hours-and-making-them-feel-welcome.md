@@ -7,7 +7,7 @@ If a single student in your office hours, this means you are able to provide the
 
 You and the student may discover that there are more gaps in their knowledge than they are aware about. If this is the case and time permits, try offering practice problems and/or providing different explanations until you are both confident about your understanding. After all, your goal should not be just to answer their questions but to help them have a better understanding of the learning outcomes from class.
 
-### **A few students **
+### **A few students**
 When there are a few students (2-8) show up to your office hours, your aim should be to provide as much personalized support as possible to each student while simultaneously being inclusive to everyone. It can be a little challenging to manage this, but here are some tips:
 
 * It is common for students to have similar questions for office hours. **Start by asking everyone to describe their questions and prioritize the ones that all of the students have in common**. As you address their questions, allow plenty of opportunities for students to ask for any clarification for more personal support. 
