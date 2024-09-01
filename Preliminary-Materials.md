@@ -1,0 +1,9 @@
+* Does the instructor upload any slides or notes on Canvas? How closely does it follow the text?
+
+* What is the pacing like?
+
+* Do the materials go over many examples or is it more theoretical?
+
+* Is the class different compared to other statistics classes I have TA’d for? If so, in what way?
+
+Reviewing preliminary materials will help you start planning your discussion sections and notes to best complement the class, serve student needs, and align with the learning goals.
