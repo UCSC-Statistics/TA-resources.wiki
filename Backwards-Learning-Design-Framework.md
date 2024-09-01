@@ -75,7 +75,7 @@ Understanding student performance helps you provide the appropriate support.
 
 **Evidence** should also be clear to students so that they understand how they are progressing in relation to their goals. 
 This empowers students to be more accountable for their learning  by helping them recognize areas of strength and pinpointing any room for improvement. 
-Evidence of learning is key information to have for TA because it gives you a sense where students are at in their knowledge. In addition, it also provides a form of feedback that helps you understand how effective you are as a TA and how to best support students in achieving their goals. This evidence should also be transparent to students as well. You want students to be aware about where they are positioned with respect to achieving their goals. This is important so they understand which areas they need to improve upon and also helps instill confidence.
+**Evidence** of learning is key information to have for TA because it gives you a sense where students are at in their knowledge. In addition, it also provides a form of feedback that helps you understand how effective you are as a TA and how to best support students in achieving their goals. This **evidence** should also be transparent to students as well. You want students to be aware about where they are positioned with respect to achieving their goals. This is important so they understand which areas they need to improve upon and also helps instill confidence.
 
 You can employ various strategies in your sections to assess whether students are achieving their learning outcomes. Some prominent methods include:
 * **Questioning Techniques**: 
@@ -90,11 +90,11 @@ You can employ various strategies in your sections to assess whether students ar
   * At the end of your section, ask students to submit a brief response to a question or provide feedback to see what was understood and how much they learned. 
 
 **Example**: Hypothesis Testing
-Questioning Techniques: Pose questions directly related to the steps of hypothesis testing, such as "What is the null hypothesis in this scenario?" or "How do we calculate the p-value here?"
-Conceptual Explanations: Encourage students to explain the process of hypothesis testing in their own words, including why we use a t-test or z-test and what the results mean.
-Peer Teaching: Have students pair up and explain the steps of hypothesis testing to each other, or have one student walk through a problem while others listen and provide feedback.
-Independent Problem Solving: Give students an easy low-stakes problem to solve on their own then review the solution together.
-Exit Tickets: At the end of your section, ask students to write down the steps of hypothesis testing and identify any parts they found confusing.
+* **Questioning Techniques**: Pose questions directly related to the steps of hypothesis testing, such as "What is the null hypothesis in this scenario?" or "How do we calculate the p-value here?"
+* **Conceptual Explanations**: Encourage students to explain the process of hypothesis testing in their own words, including why we use a t-test or z-test and what the results mean.
+* **Peer Teaching**: Have students pair up and explain the steps of hypothesis testing to each other, or have one student walk through a problem while others listen and provide feedback.
+* **Independent Problem Solving**: Give students an easy low-stakes problem to solve on their own then review the solution together.
+* **Exit Tickets**: At the end of your section, ask students to write down the steps of hypothesis testing and identify any parts they found confusing.
 
 ## _Stage 3_ - Planning activities and learning experiences for instruction
 The final stage of the backwards learning design is where you synthesize the learning outcome and assessments into a teaching plan. Here is where you reflect upon your insights gained from the previous stages to serve as a foundation for planning your section.
