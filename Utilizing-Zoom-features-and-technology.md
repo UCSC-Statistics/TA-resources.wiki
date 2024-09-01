@@ -1,3 +1,4 @@
+## Zoom
 https://its.ucsc.edu/zoom/index.html
 https://sites.google.com/ucsc.edu/campusresources/zoom
 
@@ -20,3 +21,19 @@ You can register Zoom meetings weekly on the same days by  clicking on the “Re
 [Insert Image]
 
 The other settings further down the page control security and various meeting options. Any time you schedule a Zoom meeting, you should ensure that the “Only authenticates users can join meetings” is enabled to safeguard against any people outside of UCSC joining your meeting. 
+
+## Connecting IPad
+
+On Zoom, it is important to provide an experience that can match writing on a whiteboard in a physical office.
+
+One seamless way that this can be emulated is by connecting to your iPad if you have one.
+
+You can start connecting your iPad by selecting the “share screen” option and then choosing to share by airplay or through a USB cable. 
+
+[Insert Image]
+
+From there, your iPad will effectively be a whiteboard that you can write on and will show what you are doing in real time. 
+
+The textbook and problems from Canvas can be displayed through the screen sharing function enhancing student support
+
+
