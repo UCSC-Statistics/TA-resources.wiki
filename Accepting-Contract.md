@@ -1,9 +1,3 @@
-## Preparing for the quarter
-https://grad.soe.ucsc.edu/ta
-stat-gra@ucsc.edu
-
-### Accepting Contract
-
 * Submit Your Application: 
   * Every quarter you will receive an email letting you know that you can apply  for the TA position.
 * Receive Appointment Offer Letter:
