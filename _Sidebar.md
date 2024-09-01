@@ -44,7 +44,6 @@ UCSC Statistics TA Wiki
 
 ### Office Hours
 - [[Overview: Office Hours]]
-- [[Promoting Office Hours]]
 - [[Advertising Office hours]]
 - [[Effectively helping students during office hours and making them feel welcome]]
 - [[Reserving Rooms for Office Hours or Review Sessions]]
