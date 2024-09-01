@@ -6,16 +6,16 @@ https://jse.amstat.org/v10n3/garfield.html
 
 In this age of technology and abundance of data, statistical literacy is more important than ever. Through your teaching, you can make a positive impact to the students by instilling these skills which will help impact future generations. Becoming an effective TA requires care, effective management, clear communication skills, and the passion to share knowledge.  You’ll find that these same qualities will be helpful for: 
 
-### Professional Development
+### I. Professional Development
 Being a TA enhances your teaching, communication, leadership, and time management skills. This role builds a valuable skill set for both academic and non-academic careers, preparing you for future professional opportunities.
 
-### Identity as a Graduate Student
+### II. Identity as a Graduate Student
 As a TA, you gain a deeper understanding of your academic identity by balancing student and educator roles. This experience reinforces your commitment to your field and enriches your graduate journey.
 
-### Adopting New Perspectives
+### III. Adopting New Perspectives
 Interacting with diverse students broadens your understanding and fosters an inclusive teaching approach. Adapting to different learning styles enhances your ability to connect with students and improves your overall teaching effectiveness.
 
-### Making a difference and inspiring students
+### IV. Making a difference and inspiring students
 As a TA, you can significantly impact students' lives by fostering a supportive learning environment. Your enthusiasm and dedication can inspire a lasting passion for learning and contribute to students' academic and future success.	
 
 ## Role as a TA
