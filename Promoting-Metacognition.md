@@ -31,13 +31,13 @@ Examples of you can try:
    * **Implementation**: Provide a problem and have students take turns thinking aloud as they solve it. Encourage the listening student to ask clarifying questions and offer constructive feedback.
 * **HOGTIES**
    * **Description**: HOGTIES is an acronym for a problem-solving strategy that stands for:
-    * H: Highlight the key information
-    * O: Organize the information
-    * G: Guess what the problem is about
-    * T: Test your guess by working through the problem
-    * I: Identify any mistakes
-    * E: Evaluate your solution
-    * S: Summarize what you learned
+      * H: Highlight the key information
+      * O: Organize the information
+      * G: Guess what the problem is about
+      * T: Test your guess by working through the problem
+      * I: Identify any mistakes
+      * E: Evaluate your solution
+      * S: Summarize what you learned
   * **Benefits**: This structured approach helps students systematically work through problems and reflect on their solutions.
   * **Implementation**: Teach students the HOGTIES strategy and apply it to several problems during the section. Have students practice each step and discuss their thought process.
 * **Self-Explanation**
