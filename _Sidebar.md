@@ -39,6 +39,7 @@ UCSC Statistics TA Wiki
 - [[Backwards Learning Design Framework]]
 - [[Guidelines for Selecting Practice Problems]]
 - [[Time Management]]
+- [[Planning Summary]]
 - [[Engagement via Active Learning]]
 - [[Promoting Metacognition]]
 
