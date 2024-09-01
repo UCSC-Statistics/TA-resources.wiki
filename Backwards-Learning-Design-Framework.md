@@ -102,11 +102,11 @@ The final stage of the backwards learning design is where you synthesize the lea
 The main idea that you will want to keep in mind as you plan is that succeeding in a statistics class requires consistent and deliberate practice. Students should be doing various **representative practice problems** as they can feasibly do in a section. You can center your lesson planning around selecting the right problems for students to work on and for you to cover. Problems are the key ingredient for a successful section.
 
 **Example**: Hypothesis Testing
-* Practice Problems: Select a variety of problems that involve hypothesis testing for a population mean. Include both simple problems to build confidence and more complex problems to challenge students.
-* Step-by-Step Solutions: Walk through the solutions step-by-step, highlighting key concepts such as identifying the null and alternative hypotheses, calculating the test statistic, finding the p-value, and making a decision.
-* Group Work: Have students work in small groups to solve problems and then discuss their solutions with the class. This promotes collaboration and allows students to learn from each other.
-* Real-World Data: Use real-world data sets to make the problems more engaging. For example, compare use the hypothesis testing example used recently to show the efficacy of the Pfizer Vaccine: https://www.nejm.org/doi/full/10.1056/NEJMoa2110345
-* Interactive Tools: Utilize interactive tools such as statistical software or online calculators to help students visualize the process and results of hypothesis testing. There is a plethora of resources that you can use to illustrate it. Here are some good places to look at for tools:
+* **Practice Problems**: Select a variety of problems that involve hypothesis testing for a population mean. Include both simple problems to build confidence and more complex problems to challenge students.
+* **Step-by-Step Solutions**: Walk through the solutions step-by-step, highlighting key concepts such as identifying the null and alternative hypotheses, calculating the test statistic, finding the p-value, and making a decision.
+* **Group Work**: Have students work in small groups to solve problems and then discuss their solutions with the class. This promotes collaboration and allows students to learn from each other.
+* **Real-World Data**: Use real-world data sets to make the problems more engaging. For example, compare use the hypothesis testing example used recently to show the efficacy of the Pfizer Vaccine: https://www.nejm.org/doi/full/10.1056/NEJMoa2110345
+* **Interactive Tools**: Utilize interactive tools such as statistical software or online calculators to help students visualize the process and results of hypothesis testing. There is a plethora of resources that you can use to illustrate it. Here are some good places to look at for tools:
   * shiny.rstudio.com/gallery/
   * github.com
   * rpubs.com
