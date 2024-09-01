@@ -8,32 +8,32 @@ Here are some key considerations to account for when managing your time:
 
 Try to keep track of the anticipated amount of time needed to cover each problem/activity. A general rule of thumb is that the amount of time should scale according to the difficulty and importance of the problem.
 
-Here’s a general draft of how to distribute time during a typical one-hour section:
-* Introduction and Announcements (5 minutes)
+Here’s a **general draft** of how to distribute time during a typical one-hour section:
+* **Introduction and Announcements** (5 minutes)
   * Briefly review the agenda for the session.
   * Highlight any important announcements or upcoming deadlines.
-* Problem 1 (15 minutes)
-* Introduction and Review (5 minutes):
+* **Problem 1 **(15 minutes)
+* **Introduction and Review** (5 minutes):
   * Introduce the first problem, connecting it to relevant key concepts.
   * Review any necessary background information.
-* Solving the Problem (10 minutes):
+* **Solving the Problem** (10 minutes):
   * Work through the problem step-by-step on the board.
   * Encourage students to ask questions and engage with the material.
-* Problem 2 (15 minutes)
-* Introduction and Review (5 minutes):
+* **Problem 2** (15 minutes)
+* **Introduction and Review** (5 minutes):
   * Introduce the second problem and review related concepts as needed.
 * Solving the Problem (10 minutes):
   * Solve the problem, involving students in the process and addressing any questions.
-* Problem 3 (15 minutes)
-* Introduction and Review (5 minutes):
+* **Problem 3**(15 minutes)
+* **Introduction and Review** (5 minutes):
   * Introduce the third problem, providing any necessary context and review.
-* Solving the Problem (10 minutes):
+* **Solving the Problem** (10 minutes):
   * Work through the problem, ensuring student participation and understanding.
-* Discussion and Q&A (5 minutes)
+* **Discussion and Q&A** (5 minutes)
   * Facilitate a discussion on the problems worked on during the session.
   * Encourage students to share their solutions and thought processes.
   * Address any remaining questions or clarify difficult concepts.
-* Wrap-Up and Preview (5 minutes)
+* **Wrap-Up and Preview**(5 minutes)
   * Summarize the key points covered during the session.
   * Provide a brief overview of what will be covered in the next section.
   * Remind students of any upcoming assignments or readings.
