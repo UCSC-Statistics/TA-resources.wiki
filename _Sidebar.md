@@ -63,7 +63,6 @@ UCSC Statistics TA Wiki
 - [[Understanding the grading criteria]]
 - [[GradeScope and Canvas resources]]
 - [[Providing constructive feedback to students]]
-- [[Ensuring fairness and consistency in grading]]
 
 
 ### Communicating with the Professor
