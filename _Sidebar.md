@@ -5,7 +5,7 @@ UCSC Statistics TA Wiki
 
 ### Introduction
 - [[Our Role]]
-- [[Importance of inclusing TAing]]
+- [[Importance of inclusive TAing]]
 
 
 ### Preparing for the Quarter
