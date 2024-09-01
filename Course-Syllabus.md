@@ -1,8 +1,8 @@
 * Is the course, as described on the syllabus, consistent with what was discussed with the instructor? 
- * If there is anything different, you should contact your instructor to clarify.
+  * If there is anything different, you should contact your instructor to clarify.
 
 * How are grades evaluated?
- * Understanding how things are graded will help you know what to focus on to help students succeed. 
+  * Understanding how things are graded will help you know what to focus on to help students succeed. 
 
 * What are the most important learning outcomes of the course? 
  * These outcomes will drive the way you structure and plan for your sections.
