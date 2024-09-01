@@ -13,11 +13,11 @@ Below are some expectations that you should have for the students in your sectio
 
 ### I. Course Logistics
 
-First you want to make sure that they understand all of the course guidelines and logistics on the syllabus. 
+You want to ensure they understand all of the course guidelines and logistics on the syllabus. 
 
 The best time to communicate this information is at the beginning of the quarter so that students understand what is expected of them and know how to navigate the course. Although the instructor will discuss this information, emphasizing or clarifying things doesn’t hurt. If you notice anything meaningful about the course that may cause confusion or that you’re receiving many of the same questions, it is best to address it. Common questions include whether the section is on the first week, if attendance is required, whether the textbook is mandatory, etc. Ideally, students should have a complete understanding of all the course guidelines during the first weeks, as this will serve as a foundation going into the quarter.
 
-### II.Being prepared
+### II. Being prepared
 Since the section is only an hour long, students must come prepared so that time can be used efficiently to reinforce rather than spend time building their knowledge (something they should try to do on their own). Remind them that if they do not come prepared, the following activities in the section will be more complex and limit how much can be covered.
 
 * **Attending lectures and reviewing notes/text**
