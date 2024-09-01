@@ -2,8 +2,6 @@
 
 UCSC Statistics TA Wiki
 =====================
-### Test
-- [README](grading_and_feedback.md)
 
 ### Introduction
 - [[Purpose of the manual]]
