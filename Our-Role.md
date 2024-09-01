@@ -1,5 +1,3 @@
-## Introduction
-
 Your role as a TA for the Statistics Department is incredibly impactful to the UCSC community. Since statistics courses are required either as part of a major or towards the statistical reasoning (SR) general education requirement, virtually every student has to take a statistics class at some point. As a result you’ll have the opportunity to teach and interact with a large segment of the student population.
 
 https://jse.amstat.org/v10n3/garfield.html
