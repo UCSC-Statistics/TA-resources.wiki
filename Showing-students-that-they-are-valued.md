@@ -1,6 +1,6 @@
 When students feel valued and a sense a belonging  in your sections, they are more likely to attend section and learn. Below are some ways that you can have students feel more valued in your section.
 
-* Refer to your students by their name
+* **Refer to your students by their name**
   * Referring to students by their name is a simple, but powerful way to have students feel valued and respected.
   * Names instantly make a learning community more personal and inclusive by showing that they’re a unique individual in your section.
   * Not only should you know the names of your students, but it is important that they all know the names of each other. On the first day of class, consider creating ice breaker activities so that students can introduce themselves.
