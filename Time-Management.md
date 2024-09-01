@@ -22,7 +22,7 @@ Here’s a **general draft** of how to distribute time during a typical one-hour
 * **Problem 2** (15 minutes)
 * **Introduction and Review** (5 minutes):
   * Introduce the second problem and review related concepts as needed.
-* Solving the Problem (10 minutes):
+* **Solving the Problem** (10 minutes):
   * Solve the problem, involving students in the process and addressing any questions.
 * **Problem 3**(15 minutes)
 * **Introduction and Review** (5 minutes):
