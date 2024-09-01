@@ -39,6 +39,4 @@ To ensure you get the best results from ChatGPT, use a detailed and specific pro
 
 `6. The difficulty level of each problem (e.g., easy, moderate, challenging).`
 
-`7. Diagrams or data visualizations if applicable (describe these in text if not possible to generate).`
-
-`8. Any relevant formulas or equations needed to solve the problem.`
+`7. Any relevant formulas or equations needed to solve the problem.`
