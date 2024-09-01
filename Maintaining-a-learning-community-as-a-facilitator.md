@@ -13,7 +13,7 @@ https://www.polleverywhere.com/
 
 **Note:** Since a typical discussion section is only an hour long, be mindful about the amount of time you spend addressing questions. Taking longer to answer questions that are inclusive and fundamental to understanding the material is fine. Questions that are very specific or outside of the scope of the material can always be addressed in more detail after class or during your office hours.
 
-* **Asking students  questions**
+* **Asking students**
   * If students are not asking questions themselves, create some for them.
   * Sections are a place for students to review the material and fill in gaps from their knowledge. Instead of providing your students with all the knowledge, give them opportunities to answer and explain things in their own words by asking questions.
   * Pose questions in a manner that tests students on their understanding of the learning outcomes. 
