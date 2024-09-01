@@ -9,6 +9,7 @@ UCSC Statistics TA Wiki
 
 
 ### Preparing for the Quarter
+- [[Overview]]
 - [[Accepting Contract]]
 - [[Reaching out to Instructor Before the Quarter]]
 - [[Expected Number of Hours and Working Ahead]]
@@ -21,6 +22,7 @@ UCSC Statistics TA Wiki
 - [[Preliminary Materials]]
 
 ### Building rapport with the students, or how to successfully build a learning community
+- [[Overview]]
 - [[Starting a learning community]]
 - [[Qualities of a Successful Learning Community]]
 - [[Maintaining a learning community as a facilitator]]
@@ -30,6 +32,7 @@ UCSC Statistics TA Wiki
 - [[Expectations]]
 
 ### Discussion Sections
+- [[Overview]]
 - [[Planning and preparing for section]]
 - [[Preparing for Section]]
 - [[Backwards Learning Design Framework]]
@@ -39,6 +42,7 @@ UCSC Statistics TA Wiki
 - [[Promoting Metacognition]]
 
 ### Office Hours
+- [[Overview]]
 - [[Promoting Office Hours]]
 - [[Advertising Office hours]]
 - [[Effectively helping students during office hours and making them feel welcome]
@@ -49,11 +53,13 @@ UCSC Statistics TA Wiki
 
 
 ### Communicating with the students 
+- [[Overview]]
 - [[Communication Platforms]]
 - [[Handling Difficult Conversations]]
 - [[Campus resources]]
 
 ### Grading and Providing Feedback
+- [[Overview]]
 - [[Understanding the grading criteria]]
 - [[GradeScope and Canvas resources]]
 - [[Providing constructive feedback to students]]
@@ -61,6 +67,7 @@ UCSC Statistics TA Wiki
 
 
 ### Communicating with the Professor
+- [[Overview]]
 - [[Maintaining open lines of communication]]
 - [[Teaching team meetings]]
 - [[Reporting on student progress and issues]]
@@ -68,6 +75,7 @@ UCSC Statistics TA Wiki
 - [[Dealing with difficult situations]]
 
 ### Professional Development
+- [[Overview]]
 - [[Seeking opportunities for professional development]]
 - [[Participating in training and workshops]]
 - [[Building a network of fellow teaching assistants]]
