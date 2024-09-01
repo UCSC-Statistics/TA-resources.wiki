@@ -1,4 +1,4 @@
-## Zoom
+## Utilizing Zoom
 https://its.ucsc.edu/zoom/index.html
 https://sites.google.com/ucsc.edu/campusresources/zoom
 
@@ -22,7 +22,7 @@ You can register Zoom meetings weekly on the same days by  clicking on the “Re
 
 The other settings further down the page control security and various meeting options. Any time you schedule a Zoom meeting, you should ensure that the “Only authenticates users can join meetings” is enabled to safeguard against any people outside of UCSC joining your meeting. 
 
-## Connecting IPad
+## Connecting your IPad
 
 On Zoom, it is important to provide an experience that can match writing on a whiteboard in a physical office.
 
