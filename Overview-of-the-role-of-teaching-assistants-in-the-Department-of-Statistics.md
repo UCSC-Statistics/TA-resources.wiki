@@ -29,7 +29,7 @@ All of this implies that just attending lectures is not enough for a student to 
 
 On the other hand, discussion sections consist of relatively smaller class sizes consisting between 10 - 40 students. The general purpose of the discussion section is to cover more of the material in depth and have students engage closer with the learning outcomes through more personalized interactions. As a result, discussion sections  serve as an extremely valuable resource for students to support their learning and success. If a class has a discussion section, there are multiple ones with about 5 to 40 students enrolled (a comparatively small subset to lecture). Typically TA's are expected to lead at least one section, and depending on the class, could even lead up to three (though this is very unusual). Sections last for an hour. Note that depending on the instructor, every discussion section is structured differently. 
 
-### Objective
+### Our Objective
 
 As a TA, your primary role is to support the student’s learning for these large lecture courses through your discussion sections. This means that you should always utilize the discussion sections as a learning  environment to support the success in the most effective way that you can. 
 
