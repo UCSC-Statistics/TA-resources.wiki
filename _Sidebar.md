@@ -71,7 +71,6 @@ UCSC Statistics TA Wiki
 - [[Teaching team meetings]]
 - [[Reporting on student progress and issues]]
 - [[Seeking feedback and guidance]]
-- [[Dealing with difficult situations]]
 
 ### Professional Development
 - [[Overview: Professional Development]]
