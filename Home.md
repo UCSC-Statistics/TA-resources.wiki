@@ -1,5 +1,4 @@
 
-![stats_icon](https://github.com/user-attachments/assets/a15eb0c8-2ee6-43bf-8bce-327e83c2a11f)
 Welcome to the TA Wiki for the UCSC Statistics Department! 
 
 https://engineering.ucsc.edu/departments/statistics/
@@ -33,3 +32,5 @@ The following section summarizes this document's main points to provide you with
 * **Miscellaneous** 
   * **Communication with the Teaching Team**: Be in communication with the teaching team throughout the quarter. It is important to be aware about any changes to the course that may affect your duties. If you have any questions about TAing, it’s always good to ask. Also communicate and provide feedback about anything important you noticed while TAing. This gives the opportunity for the teaching team to adapt to any needs for the class. 
 
+
+![stats_icon](https://github.com/user-attachments/assets/a15eb0c8-2ee6-43bf-8bce-327e83c2a11f)
