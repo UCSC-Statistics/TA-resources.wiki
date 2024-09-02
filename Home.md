@@ -9,6 +9,9 @@ Here, you will read about signing your contract to running a discussion section.
 
 Although this wiki is designed with TA’s from the Statistics Department in mind, the general principles and tips here can be generalized to TAing in any STEM field. Regardless of whether you are a first time TA or have extensive experience with teaching, this wiki will help you maximize your impact and help you support the student community at UCSC. Please refer to this wiki in any way that best fits your needs as a TA. Our department is committed to the development and success of TA’s.
 
+![stats_icon](https://github.com/user-attachments/assets/a15eb0c8-2ee6-43bf-8bce-327e83c2a11f)
+
+
 ## Wiki Summary
 
 The following section summarizes this document's main points to provide you with a general overview of what to do as a TA every quarter.
@@ -32,5 +35,3 @@ The following section summarizes this document's main points to provide you with
 * **Miscellaneous** 
   * **Communication with the Teaching Team**: Be in communication with the teaching team throughout the quarter. It is important to be aware about any changes to the course that may affect your duties. If you have any questions about TAing, it’s always good to ask. Also communicate and provide feedback about anything important you noticed while TAing. This gives the opportunity for the teaching team to adapt to any needs for the class. 
 
-
-![stats_icon](https://github.com/user-attachments/assets/a15eb0c8-2ee6-43bf-8bce-327e83c2a11f)
