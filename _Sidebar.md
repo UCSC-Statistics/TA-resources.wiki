@@ -1,3 +1,6 @@
+
+![stats_icon](https://github.com/user-attachments/assets/84a8485a-585d-4b46-bc32-8c62326c2b38)
+
 [[[https://upload.wikimedia.org/wikipedia/commons/5/53/The_University_of_California_1868_UCSC.svg|alt="D3js Logo"|height=212px|width=212px]]](https://d3js.org)
 
 UCSC Statistics TA Wiki
