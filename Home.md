@@ -1,3 +1,5 @@
+
+![stats_icon](https://github.com/user-attachments/assets/a15eb0c8-2ee6-43bf-8bce-327e83c2a11f)
 Welcome to the TA Wiki for the UCSC Statistics Department! 
 
 https://engineering.ucsc.edu/departments/statistics/
