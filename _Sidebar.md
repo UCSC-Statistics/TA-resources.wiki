@@ -76,7 +76,6 @@ UCSC Statistics TA Wiki
 - [[Overview: Professional Development]]
 - [[Seeking opportunities for professional development]]
 - [[Building a network of fellow teaching assistants]]
-- [[Collaborating with other TAs]]
 - [[Building your teaching portfolio]]
 
 ### How to update this manual
