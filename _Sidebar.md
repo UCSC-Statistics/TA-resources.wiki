@@ -79,10 +79,7 @@ UCSC Statistics TA Wiki
 - [[Building your teaching portfolio]]
 
 ### How to update this manual
-- [[Recap of the manual's main points]]
 - [[How to update this manual]]
-
-### Summary of this Wiki
 
 
 
