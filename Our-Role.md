@@ -34,3 +34,14 @@ As a TA, your primary role is to support the student’s learning for these larg
 Despite these sections only lasting for an hour long, there is so much value to add to a student's educational experience through your knowledge, expertise, and passion for statistics. The smaller classroom sizes place a good opportunity for you to answer questions, address concerns, help students practice, review material, and foster a learning community to promote engagement and success.
 
 Your primary objective as a TA is to utilize the discussion sections as an educational environment to support the success and learning in the most effective way that you can. Despite these sections only lasting for an hour long, there is so much value that you can add to a student's educational experience through your knowledge, expertise, and passion for statistics. The smaller classroom sizes places a good opportunity for you to answer questions, address concerns, help students practice, review material, and foster a learning community to promote engagement and success.
+
+---
+
+<div align="right">
+
+### [Next: Importance of inclusive TAing](https://github.com/andrew-le/TA-Wiki/wiki/Importance-of-inclusive-TAing) ➔
+
+</div>
+
+---
+
