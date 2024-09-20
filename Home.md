@@ -33,3 +33,12 @@ The following section summarizes this document's main points to provide you with
 * **Miscellaneous** 
   * **Communication with the Teaching Team**: Be in communication with the teaching team throughout the quarter. It is important to be aware about any changes to the course that may affect your duties. If you have any questions about TAing, it’s always good to ask. Also communicate and provide feedback about anything important you noticed while TAing. This gives the opportunity for the teaching team to adapt to any needs for the class. 
 
+---
+
+<div align="right">
+
+### [Next Section: Our Role](https://github.com/andrew-le/TA-Wiki/wiki/Our-Role) ➔
+
+</div>
+
+---
