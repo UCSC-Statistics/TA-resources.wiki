@@ -4,7 +4,8 @@ Typically instructors will schedule a meeting with all of the TA's so that you c
 
 After discussing your duties with the instructor, you will need to initiate a DocuSign of a TA Instructor checklist acknowledging your agreed upon duties. The link to this form can be found in your appointment letter e-mail or here:[ https://grad.soe.ucsc.edu/ta#ta-instructor-checklist](https://grad.soe.ucsc.edu/ta#ta-instructor-checklist). 
 
-[Attach Image]
+![Screenshot from 2024-09-20 17-37-22](https://github.com/user-attachments/assets/ad3853b1-3f44-44eb-a30d-b4d32053063c)
+
 
 Note: This form needs to be completed on Docusign before your start employment as a TA.
 
