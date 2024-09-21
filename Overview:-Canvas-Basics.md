@@ -16,3 +16,13 @@ You can access the course by clicking on the icon, which will take you to the ho
 The home page is the main page on Canvas. Although Canvas may be used differently by each instructor, generally all of the most important information such as the syllabus, contact information, lecture material, etc. can be found on this page. Each instructor has their own style, but overall this is the standard thing to do. 
 
 Two other locations on Canvas that may contain important information about the course are the “Pages” and “Files” tabs. The Pages tab may contain links to pages with notes and any general course material, while the Files tab is where you can find the files that were uploaded to the course.
+
+---
+
+<div align="right">
+
+### [Next: Course Syllabus](https://github.com/andrew-le/TA-Wiki/wiki/Course-Syllabus) ➔
+
+</div>
+
+---
