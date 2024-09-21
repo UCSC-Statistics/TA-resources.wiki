@@ -7,3 +7,13 @@
 * Communication with Teaching Team:
   * Regularly update the teaching team on these observations so they are aware of potential issues and can collaborate on strategies to address them.
   * Suggest possible interventions or ask for advice on handling specific challenges.
+
+---
+
+<div align="right">
+
+### [Next: Seeking feedback and guidance](https://github.com/andrew-le/TA-Wiki/wiki/Seeking-feedback-and-guidance) ➔
+
+</div>
+
+---
