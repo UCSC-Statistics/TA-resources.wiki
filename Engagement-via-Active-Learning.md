@@ -3,6 +3,7 @@ Lectures traditionally follow a structure in which material is learned passively
 
 In your sections, you can foster a deeper and genuine understanding of learning outcomes through active learning strategies. Active learning involves students actively engaging in their own learning. In this process, they are able to discover and build connections between concepts themselves and do things beyond just listening. This type of learning is more challenging to teach and requires more students in the end. However, it’s very rewarding as it develops true understanding and is effective and helps students succeed in the class. 
 
+For more information on **Active Learning**, please visit 
 https://tlc.ucsc.edu/resources/creating-effective-courses/active-learning/
 
 There is substantial evidence supporting the effectiveness of active learning in STEM education:
