@@ -20,7 +20,8 @@ The topic is the title of your office hours.  This is what students will see on 
 
 You can register Zoom meetings weekly on the same days by  clicking on the “Recurring meeting” option and repeating every week. The end date controls how many times you want your Zoom meetings to occur throughout the quarter. 
 
-[Insert Image]
+![Screenshot from 2024-09-20 17-50-50](https://github.com/user-attachments/assets/1238174d-e845-4d16-b807-60094016318b)
+
 
 The other settings further down the page control security and various meeting options. Any time you schedule a Zoom meeting, you should ensure that the “Only authenticates users can join meetings” is enabled to safeguard against any people outside of UCSC joining your meeting. 
 
@@ -32,7 +33,7 @@ One seamless way that this can be emulated is by connecting to your iPad if you 
 
 You can start connecting your iPad by selecting the “share screen” option and then choosing to share by airplay or through a USB cable. 
 
-![Screenshot from 2024-09-20 17-50-50](https://github.com/user-attachments/assets/1238174d-e845-4d16-b807-60094016318b)
+![Screenshot from 2024-09-20 17-52-18](https://github.com/user-attachments/assets/5ae6ecf1-5838-4875-9724-11887e67f1a8)
 
 From there, your iPad will effectively be a whiteboard that you can write on and will show what you are doing in real time. 
 
