@@ -23,3 +23,12 @@ No time card is required for you to submit as a TA. However, it is important to 
 
 If you feel that the work you are assigned will result in exceeding 20 hours in a week, make sure that you reach out to your instructor. You can reach out to other TA’s to discuss this as well.
 
+---
+
+<div align="right">
+
+### [Next: Familiarizing yourself with the course](https://github.com/andrew-le/TA-Wiki/wiki/Familiarizing-yourself-with-the-course) ➔
+
+</div>
+
+---
