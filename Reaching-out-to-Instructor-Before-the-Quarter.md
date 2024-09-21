@@ -7,3 +7,13 @@ After discussing your duties with the instructor, you will need to initiate a Do
 [Attach Image]
 
 Note: This form needs to be completed on Docusign before your start employment as a TA.
+
+---
+
+<div align="right">
+
+### [Next: Expected Number of Hours and Working Ahead](https://github.com/andrew-le/TA-Wiki/wiki/Expected-Number-of-Hours-and-Working-Ahead) ➔
+
+</div>
+
+---
