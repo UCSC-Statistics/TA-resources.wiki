@@ -37,3 +37,12 @@ From there, your iPad will effectively be a whiteboard that you can write on and
 The textbook and problems from Canvas can be displayed through the screen sharing function enhancing student support
 
 
+---
+
+<div align="right">
+
+### [Next: Overview: Communicating with the students](https://github.com/andrew-le/TA-Wiki/wiki/Overview%3A-Communicating-with-the-students) ➔
+
+</div>
+
+---
