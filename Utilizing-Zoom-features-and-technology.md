@@ -1,6 +1,8 @@
 ## Utilizing Zoom
-https://its.ucsc.edu/zoom/index.html
-https://sites.google.com/ucsc.edu/campusresources/zoom
+
+For a more in depth tutorial on how to use zoom, please check the following links:
+* https://its.ucsc.edu/zoom/index.html
+* https://sites.google.com/ucsc.edu/campusresources/zoom
 
 Many TA’s and instructors utilize Zoom to conduct office hours for it’s accessibility. Its a convenient option especially for students who have a more difficult time being on campus. Here is a guide to setting up your Zoom meeting.
 
