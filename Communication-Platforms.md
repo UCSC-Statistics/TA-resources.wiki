@@ -27,8 +27,10 @@ Anything regarding the course that has personal implications to a student can be
 
 ## Ed Discussion
 
-https://its.ucsc.edu/eddiscussion/
-https://docs.google.com/document/d/1ukRxnRz0w17s25mAccq4PZF9bjxWUY-dDpCGZESGqkY/edit
+For a more in-depth introduction to Ed Discussions on Canvas, please visit the following 
+
+* https://its.ucsc.edu/eddiscussion/
+* https://docs.google.com/document/d/1ukRxnRz0w17s25mAccq4PZF9bjxWUY-dDpCGZESGqkY/edit
 
 Fostering openness and communication with students depends a lot on the tools they have. Ideally students should have a platform that will allow them to openly ask questions and discuss the material of section. One common social platform that students use for this purpose is Discord. This website can be appealing to students because of its accessibility (most students already have a Discord) and the low stakes environment since users can create profiles anonymous to others. 
 
