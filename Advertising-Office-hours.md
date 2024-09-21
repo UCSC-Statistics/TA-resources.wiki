@@ -1,1 +1,11 @@
 Throughout your **sections**, you should promote your office hours whenever you get a good opportunity, especially if you notice a lot of students struggling with concepts. It may seem repetitive, but doing this lets students know that you are open to help them. Another good way to advertise office hours are through **Canvas** announcements. Students are most receptive to come to office hours before a big exam or an assignment due. 
+
+---
+
+<div align="right">
+
+### [Next: Effectively helping students during office hours and making them feel welcome](https://github.com/andrew-le/TA-Wiki/wiki/Effectively-helping-students-during-office-hours-and-making-them-feel-welcome) ➔
+
+</div>
+
+---
