@@ -1,5 +1,7 @@
+Here are some brief steps you need to follow regarding your contract: 
+
 * Submit Your Application: 
-  * Every quarter you will receive an email letting you know that you can apply  for the TA position.
+  * Every quarter you will receive an email letting you know you can apply for the TA position.
 * Receive Appointment Offer Letter:
   * If selected, you will receive an email from the department advisor.
   * This email will arrive a few weeks before the start of the quarter.
