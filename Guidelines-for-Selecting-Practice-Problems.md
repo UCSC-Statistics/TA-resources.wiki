@@ -40,3 +40,13 @@ To ensure you get the best results from ChatGPT, use a detailed and specific pro
 `6. The difficulty level of each problem (e.g., easy, moderate, challenging).`
 
 `7. Any relevant formulas or equations needed to solve the problem.`
+
+---
+
+<div align="right">
+
+### [Next: Time Management](https://github.com/andrew-le/TA-Wiki/wiki/Time-Management) ➔
+
+</div>
+
+---
