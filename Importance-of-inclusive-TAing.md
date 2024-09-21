@@ -1,10 +1,12 @@
-UCSC has a diverse community of students. Incorporating effective and inclusive teaching practices into your sections help students feel valued, respected, and supported in their educational journey. 
+UCSC has a diverse community of students. Incorporating effective and inclusive teaching practices into your sections helps students feel valued, respected, and supported in their educational journey. 
 
-https://tlc.ucsc.edu/
+UCSC has an excellent Teaching Center. We invite you to visit their page at 
 
+* https://tlc.ucsc.edu/
 
-https://www.lifescied.org/doi/10.1187/cbe.19-01-0021
+If you want to learn more about inclusive teaching, we invite you to read the following article:
 
+* https://www.lifescied.org/doi/10.1187/cbe.19-01-0021
 
 Effective teaching practices ensure that learning is accessible and engaging for every student, regardless of their background, learning style, or ability. This inclusivity in teaching methods helps to support individual learning needs, leading to better educational outcomes.
 
