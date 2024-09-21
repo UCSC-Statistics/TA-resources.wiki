@@ -18,9 +18,7 @@ Before you start planning for your section, you should always review the course 
 * Examples provide you with a good sense of the important types of problems students will be expected to know how to solve.
 * Go over examples from class and understand each step. Take note if the instructor has a particular method for solving problems and/or showing work. You'll want to approach problems similarly in section.
 * Note that there may be cases where the instructor's approach differs from what is shown in the textbook or homework. In these situations, it's best to ask the instructor to clarify.
-* **Enhance Engagement**: Bring your own examples, expertise, or preferences to make the material more interesting and fun. Incorporating real-life applications or current events can make the concepts more relatable. Using AI tools like ChatGPT can also help generate engaging examples and explanations.
-
-https://chatgpt.com/
+* **Enhance Engagement**: Bring your own examples, expertise, or preferences to make the material more interesting and fun. Incorporating real-life applications or current events can make the concepts more relatable. Using AI tools like ChatGPT can also help generate engaging examples and explanations. https://chatgpt.com/
 
 **Are you able to solve all of the assigned problems and homework?**
 * Please make sure you can solve any of the assigned problems, especially those the instructor wants you to cover during section.
