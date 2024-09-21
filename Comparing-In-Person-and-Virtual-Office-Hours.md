@@ -52,3 +52,13 @@ As a TA, you have the option to hold office hours in-person, virtually, or a mix
   * Use interactive features like polls, chat, and digital whiteboards to keep students engaged. Encourage the use of microphones and cameras for more natural interactions.
 * **Offer Follow-Up**
   * If technical issues arise or time runs out, offer to follow up via email or schedule a one-on-one virtual meeting to address any remaining questions.
+
+---
+
+<div align="right">
+
+### [Next: Classroom Media Access and Equipment Instructions](https://github.com/andrew-le/TA-Wiki/wiki/Classroom-Media-Access-and-Equipment-Instructions) ➔
+
+</div>
+
+---
