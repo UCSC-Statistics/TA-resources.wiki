@@ -6,3 +6,13 @@
   * Ask for feedback on your facilitation style and ways to target key learning outcomes more effectively.
 * Targeting Key Learning Outcomes:
   * Discuss with the professor how to better align your sections with the course’s key learning outcomes. This might involve prioritizing certain topics, using specific examples, or incorporating particular types of problems.
+
+---
+
+<div align="right">
+
+### [Next: Overview: Professional Development](https://github.com/andrew-le/TA-Wiki/wiki/Overview%3A-Professional-Development) ➔
+
+</div>
+
+---
