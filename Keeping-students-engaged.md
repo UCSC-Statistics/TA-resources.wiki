@@ -9,3 +9,13 @@ In your sections, you will be seeing students from a variety of majors that are 
   * It’s difficult for students  to become engaged when they feel they are just learning something for the sake of it. Show them how these concepts can be applied towards their major. 
   * Explain how statistics is useful for them beyond the course and how it can be used to understand data and make better decisions. 
 
+---
+
+<div align="right">
+
+### [Next: Ensure students stay on task](https://github.com/andrew-le/TA-Wiki/wiki/Ensure-students-stay-on-task) ➔
+
+</div>
+
+---
+
