@@ -12,3 +12,13 @@ Fostering a **learning community** is essential for several reasons:
   * Students feel more comfortable seeking help and sharing challenges, promoting collaborative learning and support among peers.
 
 By fostering a learning community in your sections, you can create an environment where students feel connected, engaged, and supported, ultimately enhancing their success in the course.
+
+---
+
+<div align="right">
+
+### [Next: Starting a learning community](https://github.com/andrew-le/TA-Wiki/wiki/Starting-a-learning-community) ➔
+
+</div>
+
+---
