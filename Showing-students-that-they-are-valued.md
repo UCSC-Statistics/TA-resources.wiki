@@ -18,3 +18,13 @@ When students feel valued and a sense a belonging  in your sections, they are mo
 * **Ask students about how they are feeling in the course through a quick check-in at the beginning of class.**
   * If they are feeling down or discouraged because of an exam quiz, consider providing affirmations as a way to uplift them.
   * Remind students about resources like office hours to reinforce that you care about their success.
+
+---
+
+<div align="right">
+
+### [Next: Expectations](https://github.com/andrew-le/TA-Wiki/wiki/Expectations) ➔
+
+</div>
+
+---
