@@ -15,3 +15,13 @@ Grading is not just about assessing students but also helping them understand th
    * Ensure feedback is clear, specific, and actionable.
 3. Being Uplifting:
    * Always provide feedback in a positive and encouraging manner to motivate students.
+
+---
+
+<div align="right">
+
+### [Next: Overview: Communicating with the Professor](https://github.com/andrew-le/TA-Wiki/wiki/Overview%3A-Communicating-with-the-Professor) ➔
+
+</div>
+
+---
