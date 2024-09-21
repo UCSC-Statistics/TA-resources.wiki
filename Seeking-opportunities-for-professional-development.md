@@ -4,3 +4,13 @@ Several resources and programs at UCSC are committed to supporting the growth an
 2. Engineering Teaching Community (ETC)
 
 These programs offer training and workshops throughout the school year, focusing on various aspects of equitable and inclusive teaching practices and professional growth. Participating in these opportunities allows you to stay updated and learn about the teaching community at UCSC.
+
+---
+
+<div align="right">
+
+### [Next: Building a network of fellow teaching assistants](https://github.com/andrew-le/TA-Wiki/wiki/Building-a-network-of-fellow-teaching-assistants) ➔
+
+</div>
+
+---
