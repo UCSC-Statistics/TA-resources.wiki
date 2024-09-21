@@ -2,6 +2,8 @@ Another key aspect of communicating effectively is utilizing the platforms in th
 
 ## Canvas Announcements
 
+For a more in-depth discussion on Canvas Announcements, please visit 
+
 https://community.canvaslms.com/t5/Canvas-Basics-Guide/What-are-Announcements/ta-p/39
 
 As a TA on Canvas, you can send messages that all students in the class will receive. These are known as “announcements” on Canvas and can be created by going to the announcements tab. Announcements have a title and content for the message you want to send.
