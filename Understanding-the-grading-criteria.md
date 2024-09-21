@@ -20,3 +20,14 @@ Once you have established the grading criteria, the next step is to construct a 
   * Balance the complexity of your rubric. A too-simple rubric may not account for all solution variations, while a too-complicated rubric can make grading cumbersome. Tailor the rubric to capture the major components of solving the problem, weighted towards the most important learning outcomes.
 
 Grading also provides insights into students' understanding, serving as feedback for your teaching based on their performance.
+
+
+---
+
+<div align="right">
+
+### [Next: GradeScope and Canvas resources](https://github.com/andrew-le/TA-Wiki/wiki/GradeScope-and-Canvas-resources) ➔
+
+</div>
+
+---
