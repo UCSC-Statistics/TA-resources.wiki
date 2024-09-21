@@ -23,3 +23,13 @@
   * You can pre-emptively address any of these points during your first section so that students have a better understanding of what is expected of them. 
 
 Even if these points were covered in a meeting, reviewing the syllabus is always beneficial. During the first couple of weeks, you'll receive many questions from students about the class. You should be familiarizing yourself with the course basics so you can answer these questions effectively.
+
+---
+
+<div align="right">
+
+### [Next: Preliminary Materials](https://github.com/andrew-le/TA-Wiki/wiki/Preliminary-Materials) ➔
+
+</div>
+
+---
