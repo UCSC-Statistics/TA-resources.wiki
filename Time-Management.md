@@ -44,3 +44,12 @@ Here’s a **general draft** of how to distribute time during a typical one-hour
 * Keep a close watch on the time to ensure all planned activities are covered without rushing.
 * Regularly seek feedback from your students on the pace and structure of the section to make necessary adjustments.
 
+---
+
+<div align="right">
+
+### [Next: Engagement via Active Learning](https://github.com/andrew-le/TA-Wiki/wiki/Engagement-via-Active-Learning) ➔
+
+</div>
+
+---
