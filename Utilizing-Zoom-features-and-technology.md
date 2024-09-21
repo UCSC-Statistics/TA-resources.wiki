@@ -12,8 +12,7 @@ Many TA’s and instructors utilize Zoom to conduct office hours for it’s acce
 
 2. The page will show several settings for configuring your Zoom meeting.
 
-![Screenshot from 2024-09-20 17-49-51](https://github.com/user-attachments/assets/6944de24-35fa-4986-a0e6-f1e1efcb0cd0)
-
+![Screenshot from 2024-09-20 17-51-37](https://github.com/user-attachments/assets/dbcfe725-16db-4d49-8395-d7b0eefd2713)
 
 Two important settings to configure here are the topic and the schedule of your meetings.
 
