@@ -28,3 +28,13 @@ For more detailed information, refer to the UCSC General Assignment Classroom Da
 * If you are still unable to obtain the code, contact the Classroom Technology team via the methods provided above.
 
 For any further questions, please email Help@ucsc.edu.
+
+---
+
+<div align="right">
+
+### [Next: Utilizing Zoom features and technology](https://github.com/andrew-le/TA-Wiki/wiki/Utilizing-Zoom-features-and-technology) ➔
+
+</div>
+
+---
