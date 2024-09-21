@@ -1,6 +1,7 @@
 Your role as a TA for the Statistics Department is incredibly impactful to the UCSC community. Since statistics courses are required either as part of a major or towards the statistical reasoning (SR) general education requirement, virtually every student has to take a statistics class at some point. As a result you’ll have the opportunity to teach and interact with a large segment of the student population.
 
-https://jse.amstat.org/v10n3/garfield.html
+Here you can read more about the challenges of teaching statistical reasoning: [https://jse.amstat.org/v10n3/garfield.htmlhttps://jse.amstat.org/v10n3/garfield.html](https://jse.amstat.org/v10n3/garfield.html)
+
 
 In this age of technology and abundance of data, statistical literacy is more important than ever. Through your teaching, you can make a positive impact to the students by instilling these skills which will help impact future generations. Becoming an effective TA requires care, effective management, clear communication skills, and the passion to share knowledge.  You’ll find that these same qualities will be helpful for: 
 
