@@ -36,7 +36,7 @@ Reviewing may take more time if you are new to TAing for introductory statistics
 
 <div align="right">
 
-### [Next: Planning and preparing for section](https://github.com/andrew-le/TA-Wiki/wiki/Planning-and-preparing-for-section) ➔
+### [Next: Backwards Learning Design Framework](https://github.com/andrew-le/TA-Wiki/wiki/Backwards-Learning-Design-Framework) ➔
 
 </div>
 
