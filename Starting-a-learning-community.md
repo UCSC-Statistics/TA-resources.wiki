@@ -15,3 +15,13 @@ Below are general tips that you can apply during the first week to start establi
   * In order for any community to thrive, it is important for every member to understand and follow expectations.
   * A set of expectations should be clearly outlined so that students understand how to gain the most out of discussion sections.
   * It’s much easier for students to follow expectations when it is established early on. 
+
+---
+
+<div align="right">
+
+### [Next: Qualities of a Successful Learning Community](https://github.com/andrew-le/TA-Wiki/wiki/Qualities-of-a-Successful-Learning-Community) ➔
+
+</div>
+
+---
