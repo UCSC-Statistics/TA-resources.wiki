@@ -7,3 +7,13 @@
 * Is the class different compared to other statistics classes I have TA’d for? If so, in what way?
 
 Reviewing preliminary materials will help you start planning your discussion sections and notes to best complement the class, serve student needs, and align with the learning goals.
+
+---
+
+<div align="right">
+
+### [Next: Overview: Building a Learning community](https://github.com/andrew-le/TA-Wiki/wiki/Overview%3A-Building-a-Learning-community) ➔
+
+</div>
+
+---
