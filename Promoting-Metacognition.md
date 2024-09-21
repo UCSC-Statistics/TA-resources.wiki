@@ -52,3 +52,13 @@ Examples of you can try:
   * **Description**: Students create visual representations of the relationships between different concepts.
   * **Benefits**: This helps students organize their knowledge and see connections between different topics.
   * **Implementation**: Have students create concept maps for a topic, showing how different ideas are linked. Use these maps to guide problem-solving discussions.
+
+---
+
+<div align="right">
+
+### [Next: Overview: Office Hours](https://github.com/andrew-le/TA-Wiki/wiki/Overview%3A-Office-Hours) ➔
+
+</div>
+
+---
