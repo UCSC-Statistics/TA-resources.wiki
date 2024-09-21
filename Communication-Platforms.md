@@ -35,3 +35,13 @@ Although students tend to create their own **Discords** for a class, it is not a
 An alternative asynchronous communication platform that can be used is **Ed Discussion**. This website shares many of the same features of Discord that students love but can be integrated into the course officially through Canvas. As a TA, you can enable Ed Discussion under the Canvas settings. Unlike Discord, students can create dedicated discussion threads for asking questions and making comments. There are also channels for students to freely chat with each other and ways for them to directly message you.
 
 You can use this tutorial made by Stanford: https://canvashelp.stanford.edu/hc/en-us/articles/4402081717011-Getting-Started-with-Ed-Discussion
+
+---
+
+<div align="right">
+
+### [Next: Handling Difficult Conversations](https://github.com/andrew-le/TA-Wiki/wiki/Handling-Difficult-Conversations) ➔
+
+</div>
+
+---
