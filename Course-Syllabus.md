@@ -1,3 +1,5 @@
+Here are some things to reflect upon as you browse through the course:
+
 * Is the course, as described on the syllabus, consistent with what was discussed with the instructor? 
   * If there is anything different, you should contact your instructor to clarify.
 
