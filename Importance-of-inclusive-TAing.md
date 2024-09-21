@@ -18,6 +18,8 @@ Such practices also challenge students to think beyond their own experiences, pr
 
 As a TA, it is essential that you structure your teaching and discussion sections in a manner that promotes these values. In this guide, you will learn how this can be done through establishing a learning community and planning for your sections. 
 
+Here is a series of recourses that our university Teaching Center has compiled for all of you:
+
 https://tlc.ucsc.edu/resources/
 
 ---
