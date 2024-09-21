@@ -12,7 +12,8 @@ Here are some brief steps you need to follow regarding your contract:
 
 An example of what the form looks like is provided below:
 
-[Attach Image]
+![Screenshot from 2024-09-20 17-36-31](https://github.com/user-attachments/assets/1fc28aee-b4ee-46cb-8065-4ce6abc2ba6f)
+
 
 You can officially accept an assigned TA position by responding "yes" to the e-mail. Make sure that the instructor is included in the response so that they are aware you accepted the offer. 
 
