@@ -2,6 +2,7 @@ Consider creating a comprehensive teaching portfolio to document your progress a
 
 You can also use a teaching portfolio as a way to reflect and document your teaching philosophy, strategies, and experiences. Your reflections can incorporate your approaches to teaching based on student feedback and what you’ve learned from professional development activities. 
 
+
 ---
 
 <div align="right">
