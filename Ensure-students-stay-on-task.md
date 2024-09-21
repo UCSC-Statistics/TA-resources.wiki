@@ -13,3 +13,13 @@ It’s common for students to become distracted during section. Although it may 
   * If you happen to notice any students who need support, guide them in the right direction. 
   * Provide feedback to any students with their progress. Providing the right praise towards their work and productivity can go a long way! 
   * Having groups share and present their results through sharebacks is also an effective way to help keep students accountable and provide them with a voice to the class. 
+
+---
+
+<div align="right">
+
+### [Next: Showing students that they are valued](https://github.com/andrew-le/TA-Wiki/wiki/Showing-students-that-they-are-valued) ➔
+
+</div>
+
+---
