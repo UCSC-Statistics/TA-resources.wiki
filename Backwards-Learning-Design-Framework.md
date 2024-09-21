@@ -110,3 +110,13 @@ The main idea that you will want to keep in mind as you plan is that succeeding 
   * shiny.rstudio.com/gallery/
   * github.com
   * rpubs.com
+
+---
+
+<div align="right">
+
+### [Next: Guidelines for Selecting Practice Problems](https://github.com/andrew-le/TA-Wiki/wiki/Guidelines-for-Selecting-Practice-Problems) ➔
+
+</div>
+
+---
