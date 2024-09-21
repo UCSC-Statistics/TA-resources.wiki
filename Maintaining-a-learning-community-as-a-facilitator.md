@@ -9,6 +9,7 @@ As TA’s we are knowledgeable and passionate about our material which can lead 
   * In general, a good time to ask questions is right after introducing any substantial learning outcomes.
   * Students can often feel self-conscious or anxious about asking questions out of fear of being judged. Thus, students need to understand that the discussion section is a space for them to interact and have fun with the material. Remind students that questions are a natural part of the learning process for everyone and they should not feel ashamed about being confused. We are all here to learn together.
 
+Here is a link to a very commonly used poll toll used by our faculty and lecturers:
 https://www.polleverywhere.com/
 
 **Note:** Since a typical discussion section is only an hour long, be mindful about the amount of time you spend addressing questions. Taking longer to answer questions that are inclusive and fundamental to understanding the material is fine. Questions that are very specific or outside of the scope of the material can always be addressed in more detail after class or during your office hours.
