@@ -1,6 +1,6 @@
-Courses at UCSC are managed through a learning management system called Canvas. Canvas is a web-based learning management system that virtually all instructors use to manage learning materials at UCSC. The link to Canvas can be found here: 
+Courses at UCSC are managed through a learning management system called Canvas. Canvas is a web-based learning management system that virtually all instructors use to manage learning materials at UCSC. The link to Canvas can be found here: https://its.ucsc.edu/canvas/ 
 
-https://its.ucsc.edu/canvas/ 
+For a more in depth tutorial on how to use Canvas, please refer to 
 
 https://tlc.ucsc.edu/resources/teaching-with-digital-tools/canvas/ 
 
