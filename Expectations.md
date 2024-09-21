@@ -5,3 +5,13 @@ Throughout the quarter, you should always emphasize the importance of following 
 ### Communicating Expectations
 
 Effective communication between a TA and students is fundamental for fostering an enriching learning environment. Not only does it help us understand and address student’s needs/concerns about the class, but also empowers students to express themselves and be an active participant in the class. 
+
+---
+
+<div align="right">
+
+### [Next: Overview: Discussion Sections](https://github.com/andrew-le/TA-Wiki/wiki/Overview%3A-Discussion-Sections) ➔
+
+</div>
+
+---
