@@ -16,5 +16,14 @@ Overall here we recommend:
 5. Remember that there is only so much you are able to do as a TA. Even though you may not always be in a position to provide a solution, students will appreciate supporting them in any way that you can. 
 
 
+---
+
+<div align="right">
+
+### [Next: Campus resources](https://github.com/andrew-le/TA-Wiki/wiki/Campus-resources) ➔
+
+</div>
+
+---
 
 
