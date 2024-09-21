@@ -18,3 +18,13 @@ https://www.polleverywhere.com/
   * Sections are a place for students to review the material and fill in gaps from their knowledge. Instead of providing your students with all the knowledge, give them opportunities to answer and explain things in their own words by asking questions.
   * Pose questions in a manner that tests students on their understanding of the learning outcomes. 
   * Avoid asking simple questions that involve yes or no and strive for questions that test them on important concepts that they might not fully understand. 
+
+---
+
+<div align="right">
+
+### [Next: Keeping students engaged](https://github.com/andrew-le/TA-Wiki/wiki/Keeping-students-engaged) ➔
+
+</div>
+
+---
