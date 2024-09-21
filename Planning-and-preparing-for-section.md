@@ -31,3 +31,13 @@ https://chatgpt.com/
 Although preparing for sections may seem unnecessary due to your knowledge and mastery in statistics, it is an essential responsibility that you have as a TA. Understanding statistical concepts is one thing, but explaining and teaching these concepts to students is another. As you browse through the class material and review it, you are also thinking about how to teach the concepts along with any potential issues to watch out for. Moreover, this process helps ensure that you align yourself with the course's learning goals and provides the necessary context for designing a section that supplements the class.
 
 Reviewing may take more time if you are new to TAing for introductory statistics. Fortunately, once you TA for the same class multiple times, the time you spend on this stage dramatically reduces.
+
+---
+
+<div align="right">
+
+### [Next: Planning and preparing for section](https://github.com/andrew-le/TA-Wiki/wiki/Planning-and-preparing-for-section) ➔
+
+</div>
+
+---
