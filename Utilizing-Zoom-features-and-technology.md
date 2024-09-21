@@ -8,11 +8,12 @@ Many TA’s and instructors utilize Zoom to conduct office hours for it’s acce
 
 1. Navigate to the “Zoom” tab on Canvas. Make sure that the instructor for the course has it enabled.  Then click on “Schedule a New Meeting”
 
-[Insert Image]
+![Screenshot from 2024-09-20 17-49-51](https://github.com/user-attachments/assets/dbb60b43-8979-4d76-8012-16d3b67e1769)
 
 2. The page will show several settings for configuring your Zoom meeting.
 
-[Insert Image]
+![Screenshot from 2024-09-20 17-49-51](https://github.com/user-attachments/assets/6944de24-35fa-4986-a0e6-f1e1efcb0cd0)
+
 
 Two important settings to configure here are the topic and the schedule of your meetings.
 
@@ -32,7 +33,7 @@ One seamless way that this can be emulated is by connecting to your iPad if you 
 
 You can start connecting your iPad by selecting the “share screen” option and then choosing to share by airplay or through a USB cable. 
 
-[Insert Image]
+![Screenshot from 2024-09-20 17-50-50](https://github.com/user-attachments/assets/1238174d-e845-4d16-b807-60094016318b)
 
 From there, your iPad will effectively be a whiteboard that you can write on and will show what you are doing in real time. 
 
