@@ -82,3 +82,13 @@ Succeeding in a statistics class comes down to practice, practice, practice.
 6. Refine the Lesson Plan
   * Adjust based on estimated time and student needs.
   * Be flexible in modifying the plan as required during the section.
+
+---
+
+<div align="right">
+
+### [Next: Planning and preparing for section](https://github.com/andrew-le/TA-Wiki/wiki/Planning-and-preparing-for-section) ➔
+
+</div>
+
+---
