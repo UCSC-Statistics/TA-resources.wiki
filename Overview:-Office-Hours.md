@@ -16,3 +16,13 @@ It’s also effective to let students know what they can utilize office hours fo
   * Discussing statistics beyond what is taught in class
 
 However a student needs support in office hours, you should try to provide value that they cannot easily generate on their own.
+
+---
+
+<div align="right">
+
+### [Next: Advertising Office hours](https://github.com/andrew-le/TA-Wiki/wiki/Advertising-Office-hours) ➔
+
+</div>
+
+---
