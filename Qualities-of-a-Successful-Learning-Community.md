@@ -20,3 +20,13 @@ To build a learning community, it is helpful to envision what a successful commu
 * **Equity**
   * Every student needs to feel valued and receive as much attention as the other students. 
   * Students should feel they are receiving the same amount of encouragement, support, and contribution at the same level as everyone else. 
+
+---
+
+<div align="right">
+
+### [Next: Maintaining a learning community as a facilitator](https://github.com/andrew-le/TA-Wiki/wiki/Maintaining-a-learning-community-as-a-facilitator) ➔
+
+</div>
+
+---
