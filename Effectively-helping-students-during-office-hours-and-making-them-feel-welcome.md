@@ -17,3 +17,13 @@ When there are a few students (2-8) show up to your office hours, your aim shoul
 
 ### **Many students**
 Right before exams, it is common to see many students attend your office hours. With so many students, providing support that is too individualized will lead to many students waiting to have their questions answered. One effective way to accomodate a bunch of students at once is to **conduct a mini review of the important learning outcomes**. You can even refer to your notes from discussion sections to facilitate this. Students can use this opportunity to ask about more specific questions along the way. 
+
+---
+
+<div align="right">
+
+### [Next: Reserving Rooms for Office Hours or Review Sessions](https://github.com/andrew-le/TA-Wiki/wiki/Reserving-Rooms-for-Office-Hours-or-Review-Sessions) ➔
+
+</div>
+
+---
