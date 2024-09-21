@@ -7,3 +7,13 @@ By knowing how the course is set up, you can also anticipate where students migh
 Lastly, having strong familiarity with the course also helps increase your **confidence** with doing your job as a TA, which will help you answer questions and teach students. When students see that you are knowledgeable and well-prepared, they are more likely to trust and respect you.  This connection is essential for fostering an engaging and effective learning environment.
 
 **How**? You can familiarize yourself with the syllabus and course material through a website known as **Canvas**. The next section will walk you through the basics of navigating this website.
+
+---
+
+<div align="right">
+
+### [Next: Overview: Canvas Basics](https://github.com/andrew-le/TA-Wiki/wiki/Overview%3A-Canvas-Basics) ➔
+
+</div>
+
+---
