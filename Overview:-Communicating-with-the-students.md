@@ -10,3 +10,14 @@ The key to effectively communicating as a TA involves two main components:
 Although students should already know information regarding exams and assessments from lectures or Canvas, it’s a good idea to communicate with students any details that they may overlook. This has the benefit of allowing students the opportunity to ask questions and  clarify anything they are confused about
 
 Remind students of upcoming deadlines and any changes to any of the course schedules. 
+
+
+---
+
+<div align="right">
+
+### [Next: Communication Platforms](https://github.com/andrew-le/TA-Wiki/wiki/Communication-Platforms) ➔
+
+</div>
+
+---
