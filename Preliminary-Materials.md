@@ -1,3 +1,5 @@
+Here are some more things to reflect upon as you browse through the course:
+
 * Does the instructor upload any slides or notes on Canvas? How closely does it follow the text?
 
 * What is the pacing like?
