@@ -22,7 +22,7 @@ Right before exams, it is common to see many students attend your office hours. 
 
 <div align="right">
 
-### [Next: Reserving Rooms for Office Hours or Review Sessions](https://github.com/andrew-le/TA-Wiki/wiki/Reserving-Rooms-for-Office-Hours-or-Review-Sessions) ➔
+### [Next: Reserving Rooms for Office Hours or Review Sessions](https://github.com/UCSC-Statistics/TA-resources/wiki/Reserving-Rooms-for-Office-Hours-or-Review-Sessions) ➔
 
 </div>
 
