@@ -9,7 +9,7 @@ These programs offer training and workshops throughout the school year, focusing
 
 <div align="right">
 
-### [Next: Building a network of fellow teaching assistants](https://github.com/andrew-le/TA-Wiki/wiki/Building-a-network-of-fellow-teaching-assistants) ➔
+### [Next: Building a network of fellow teaching assistants](https://github.com/UCSC-Statistics/TA-resources/wiki/Building-a-network-of-fellow-teaching-assistants) ➔
 
 </div>
 
