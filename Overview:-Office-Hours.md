@@ -21,7 +21,7 @@ However a student needs support in office hours, you should try to provide value
 
 <div align="right">
 
-### [Next: Advertising Office hours](https://github.com/andrew-le/TA-Wiki/wiki/Advertising-Office-hours) ➔
+### [Next: Advertising Office hours](https://github.com/UCSC-Statistics/TA-resources/wiki/Advertising-Office-hours) ➔
 
 </div>
 
