@@ -10,7 +10,7 @@ I would encourage you to use this as a space to exchange ideas, discuss challeng
 
 <div align="right">
 
-### [Next: Building your teaching portfolio](https://github.com/andrew-le/TA-Wiki/wiki/Building-your-teaching-portfolio) ➔
+### [Next: Building your teaching portfolio](https://github.com/UCSC-Statistics/TA-resources/wiki/Building-your-teaching-portfolio) ➔
 
 </div>
 
