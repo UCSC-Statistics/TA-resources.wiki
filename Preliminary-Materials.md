@@ -14,7 +14,7 @@ Reviewing preliminary materials will help you start planning your discussion sec
 
 <div align="right">
 
-### [Next: Overview: Building a Learning community](https://github.com/andrew-le/TA-Wiki/wiki/Overview%3A-Building-a-Learning-community) ➔
+### [Next: Overview: Building a Learning community](https://github.com/UCSC-Statistics/TA-resources/wiki/Overview%3A-Building-a-Learning-community) ➔
 
 </div>
 
