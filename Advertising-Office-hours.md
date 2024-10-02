@@ -4,7 +4,7 @@ Throughout your **sections**, you should promote your office hours whenever you 
 
 <div align="right">
 
-### [Next: Effectively helping students during office hours and making them feel welcome](https://github.com/andrew-le/TA-Wiki/wiki/Effectively-helping-students-during-office-hours-and-making-them-feel-welcome) ➔
+### [Next: Effectively helping students during office hours and making them feel welcome](https://github.com/UCSC-Statistics/TA-resources/wiki/Effectively-helping-students-during-office-hours-and-making-them-feel-welcome) ➔
 
 </div>
 
