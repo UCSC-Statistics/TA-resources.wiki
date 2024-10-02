@@ -5,7 +5,7 @@ Effective communication with the professor is essential for ensuring that your r
 
 <div align="right">
 
-### [Next: Teaching team meetings](https://github.com/andrew-le/TA-Wiki/wiki/Teaching-team-meetings) ➔
+### [Next: Teaching team meetings](https://github.com/UCSC-Statistics/TA-resources/wiki/Teaching-team-meetings) ➔
 
 </div>
 
