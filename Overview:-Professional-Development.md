@@ -5,7 +5,7 @@ Professional development is crucial for the ongoing growth and success of TA’s
 
 <div align="right">
 
-### [Next: Seeking opportunities for professional development](https://github.com/andrew-le/TA-Wiki/wiki/Seeking-opportunities-for-professional-development) ➔
+### [Next: Seeking opportunities for professional development](https://github.com/UCSC-Statistics/TA-resources/wiki/Seeking-opportunities-for-professional-development) ➔
 
 </div>
 
