@@ -11,7 +11,7 @@
 
 <div align="right">
 
-### [Next: Overview: Professional Development](https://github.com/andrew-le/TA-Wiki/wiki/Overview%3A-Professional-Development) ➔
+### [Next: Overview: Professional Development](https://github.com/UCSC-Statistics/TA-resources/wiki/Overview%3A-Professional-Development) ➔
 
 </div>
 
