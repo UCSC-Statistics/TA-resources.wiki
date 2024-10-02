@@ -44,7 +44,7 @@ The textbook and problems from Canvas can be displayed through the screen sharin
 
 <div align="right">
 
-### [Next: Overview: Communicating with the students](https://github.com/andrew-le/TA-Wiki/wiki/Overview%3A-Communicating-with-the-students) ➔
+### [Next: Overview: Communicating with the students](https://github.com/UCSC-Statistics/TA-resources/wiki/Overview%3A-Communicating-with-the-students) ➔
 
 </div>
 
