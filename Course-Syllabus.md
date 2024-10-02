@@ -30,7 +30,7 @@ Even if these points were covered in a meeting, reviewing the syllabus is always
 
 <div align="right">
 
-### [Next: Preliminary Materials](https://github.com/andrew-le/TA-Wiki/wiki/Preliminary-Materials) ➔
+### [Next: Preliminary Materials](https://github.com/UCSC-Statistics/TA-resources/wiki/Preliminary-Materials) ➔
 
 </div>
 
