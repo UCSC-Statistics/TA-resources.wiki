@@ -84,7 +84,7 @@ By utilizing these resources, TAs can play a critical role in identifying and ad
 
 <div align="right">
 
-### [Next: Overview: Grading](https://github.com/andrew-le/TA-Wiki/wiki/Overview%3A-Grading) ➔
+### [Next: Overview: Grading](https://github.com/UCSC-Statistics/TA-resources/wiki/Overview%3A-Grading) ➔
 
 </div>
 
