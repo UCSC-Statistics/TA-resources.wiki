@@ -18,7 +18,7 @@ It’s common for students to become distracted during section. Although it may 
 
 <div align="right">
 
-### [Next: Showing students that they are valued](https://github.com/andrew-le/TA-Wiki/wiki/Showing-students-that-they-are-valued) ➔
+### [Next: Showing students that they are valued](https://github.com/UCSC-Statistics/TA-resources/wiki/Showing-students-that-they-are-valued) ➔
 
 </div>
 
