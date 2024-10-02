@@ -33,7 +33,7 @@ For any further questions, please email Help@ucsc.edu.
 
 <div align="right">
 
-### [Next: Utilizing Zoom features and technology](https://github.com/andrew-le/TA-Wiki/wiki/Utilizing-Zoom-features-and-technology) ➔
+### [Next: Utilizing Zoom features and technology](https://github.com/UCSC-Statistics/TA-resources/wiki/Utilizing-Zoom-features-and-technology) ➔
 
 </div>
 
