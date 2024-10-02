@@ -12,7 +12,7 @@
 
 <div align="right">
 
-### [Next: Seeking feedback and guidance](https://github.com/andrew-le/TA-Wiki/wiki/Seeking-feedback-and-guidance) ➔
+### [Next: Seeking feedback and guidance](https://github.com/UCSC-Statistics/TA-resources/wiki/Seeking-feedback-and-guidance) ➔
 
 </div>
 
