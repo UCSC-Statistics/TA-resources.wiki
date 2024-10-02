@@ -20,7 +20,7 @@ Grading is not just about assessing students but also helping them understand th
 
 <div align="right">
 
-### [Next: Overview: Communicating with the Professor](https://github.com/andrew-le/TA-Wiki/wiki/Overview%3A-Communicating-with-the-Professor) ➔
+### [Next: Overview: Communicating with the Professor](https://github.com/UCSC-Statistics/TA-resources/wiki/Overview%3A-Communicating-with-the-Professor) ➔
 
 </div>
 
