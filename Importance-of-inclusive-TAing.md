@@ -26,7 +26,7 @@ https://tlc.ucsc.edu/resources/
 
 <div align="right">
 
-### [Next: Overview: Preparing for the Quarter](https://github.com/andrew-le/TA-Wiki/wiki/Overview%3A-Preparing-for-the-Quarter) ➔
+### [Next: Overview: Preparing for the Quarter](https://github.com/UCSC-Statistics/TA-resources/wiki/Overview%3A-Preparing-for-the-Quarter) ➔
 
 </div>
 
