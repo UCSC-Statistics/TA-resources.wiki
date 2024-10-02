@@ -10,7 +10,7 @@ Effective communication between a TA and students is fundamental for fostering a
 
 <div align="right">
 
-### [Next: Overview: Discussion Sections](https://github.com/andrew-le/TA-Wiki/wiki/Overview%3A-Discussion-Sections) ➔
+### [Next: Overview: Discussion Sections](https://github.com/UCSC-Statistics/TA-resources/wiki/Overview%3A-Discussion-Sections) ➔
 
 </div>
 
