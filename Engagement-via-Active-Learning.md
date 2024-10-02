@@ -66,7 +66,7 @@ As a TA, you should incorporate active learning into your sections whenever poss
 
 <div align="right">
 
-### [Next: Promoting Metacognition](https://github.com/andrew-le/TA-Wiki/wiki/Promoting-Metacognition) ➔
+### [Next: Promoting Metacognition](https://github.com/UCSC-Statistics/TA-resources/wiki/Promoting-Metacognition) ➔
 
 </div>
 
