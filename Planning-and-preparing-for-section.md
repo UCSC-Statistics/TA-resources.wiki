@@ -34,7 +34,7 @@ Reviewing may take more time if you are new to TAing for introductory statistics
 
 <div align="right">
 
-### [Next: Backwards Learning Design Framework](https://github.com/andrew-le/TA-Wiki/wiki/Backwards-Learning-Design-Framework) ➔
+### [Next: Backwards Learning Design Framework](https://github.com/UCSC-Statistics/TA-resources/wiki/Backwards-Learning-Design-Framework) ➔
 
 </div>
 
