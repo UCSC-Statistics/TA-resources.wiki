@@ -12,7 +12,7 @@ Lastly, having strong familiarity with the course also helps increase your **con
 
 <div align="right">
 
-### [Next: Overview: Canvas Basics](https://github.com/andrew-le/TA-Wiki/wiki/Overview%3A-Canvas-Basics) ➔
+### [Next: Overview: Canvas Basics](https://github.com/UCSC-Statistics/TA-resources/wiki/Overview%3A-Canvas-Basics) ➔
 
 </div>
 
