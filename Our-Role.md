@@ -40,7 +40,7 @@ Your primary objective as a TA is to utilize the discussion sections as an educa
 
 <div align="right">
 
-### [Next: Importance of inclusive TAing](https://github.com/andrew-le/TA-Wiki/wiki/Importance-of-inclusive-TAing) ➔
+### [Next: Importance of inclusive TAing](https://github.com/UCSC-Statistics/TA-resources/wiki/Importance-of-inclusive-TAing) ➔
 
 </div>
 
