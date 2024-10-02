@@ -9,7 +9,7 @@
 
 <div align="right">
 
-### [Next: Reporting on student progress and issues](https://github.com/andrew-le/TA-Wiki/wiki/Reporting-on-student-progress-and-issues) ➔
+### [Next: Reporting on student progress and issues](https://github.com/UCSC-Statistics/TA-resources/wiki/Reporting-on-student-progress-and-issues) ➔
 
 </div>
 
