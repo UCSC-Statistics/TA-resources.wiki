@@ -7,7 +7,7 @@ You can also use a teaching portfolio as a way to reflect and document your teac
 
 <div align="right">
 
-### [Next: How to update this manual](https://github.com/andrew-le/TA-Wiki/wiki/How-to-update-this-manual) ➔
+### [Next: How to update this manual](https://github.com/UCSC-Statistics/TA-resources/wiki/How-to-update-this-manual) ➔
 
 </div>
 
