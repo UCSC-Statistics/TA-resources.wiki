@@ -87,7 +87,7 @@ Succeeding in a statistics class comes down to practice, practice, practice.
 
 <div align="right">
 
-### [Next: Planning and preparing for section](https://github.com/andrew-le/TA-Wiki/wiki/Planning-and-preparing-for-section) ➔
+### [Next: Planning and preparing for section](https://github.com/UCSC-Statistics/TA-resources/wiki/Planning-and-preparing-for-section) ➔
 
 </div>
 
