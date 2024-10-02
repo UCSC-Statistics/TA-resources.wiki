@@ -37,7 +37,7 @@ The following section summarizes this document's main points to provide you with
 
 <div align="right">
 
-### [Next: Our Role](https://github.com/andrew-le/TA-Wiki/wiki/Our-Role) ➔
+### [Next: Our Role](https://github.com/UCSC-Statistics/TA-resources/wiki/Our-Role) ➔
 
 </div>
 
