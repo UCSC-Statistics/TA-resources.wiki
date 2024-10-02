@@ -48,7 +48,7 @@ Here’s a **general draft** of how to distribute time during a typical one-hour
 
 <div align="right">
 
-### [Next: Engagement via Active Learning](https://github.com/andrew-le/TA-Wiki/wiki/Engagement-via-Active-Learning) ➔
+### [Next: Engagement via Active Learning](https://github.com/UCSC-Statistics/TA-resources/wiki/Engagement-via-Active-Learning) ➔
 
 </div>
 
