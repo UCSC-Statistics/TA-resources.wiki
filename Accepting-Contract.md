@@ -23,7 +23,7 @@ You can officially accept an assigned TA position by responding "yes" to the e-m
 
 <div align="right">
 
-### [Next: Reaching out to Instructor Before the Quarter](https://github.com/andrew-le/TA-Wiki/wiki/Reaching-out-to-Instructor-Before-the-Quarter) ➔
+### [Next: Reaching out to Instructor Before the Quarter](https://github.com/UCSC-Statistics/TA-resources/wiki/Reaching-out-to-Instructor-Before-the-Quarter) ➔
 
 </div>
 
