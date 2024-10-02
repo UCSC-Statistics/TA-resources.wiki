@@ -23,7 +23,7 @@ When students feel valued and a sense a belonging  in your sections, they are mo
 
 <div align="right">
 
-### [Next: Expectations](https://github.com/andrew-le/TA-Wiki/wiki/Expectations) ➔
+### [Next: Expectations](https://github.com/UCSC-Statistics/TA-resources/wiki/Expectations) ➔
 
 </div>
 
