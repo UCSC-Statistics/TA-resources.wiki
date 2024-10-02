@@ -13,7 +13,7 @@ A comprehensive guide to grading with Gradescope can be found here: https://help
 
 <div align="right">
 
-### [Next: Providing constructive feedback to students](https://github.com/andrew-le/TA-Wiki/wiki/Providing-constructive-feedback-to-students) ➔
+### [Next: Providing constructive feedback to students](https://github.com/UCSC-Statistics/TA-resources/wiki/Providing-constructive-feedback-to-students) ➔
 
 </div>
 
