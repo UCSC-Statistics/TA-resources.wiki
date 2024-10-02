@@ -17,7 +17,7 @@ By fostering a learning community in your sections, you can create an environmen
 
 <div align="right">
 
-### [Next: Starting a learning community](https://github.com/andrew-le/TA-Wiki/wiki/Starting-a-learning-community) ➔
+### [Next: Starting a learning community](https://github.com/UCSC-Statistics/TA-resources/wiki/Starting-a-learning-community) ➔
 
 </div>
 
