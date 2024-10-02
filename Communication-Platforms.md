@@ -44,7 +44,7 @@ You can use this tutorial made by Stanford: https://canvashelp.stanford.edu/hc/e
 
 <div align="right">
 
-### [Next: Handling Difficult Conversations](https://github.com/andrew-le/TA-Wiki/wiki/Handling-Difficult-Conversations) ➔
+### [Next: Handling Difficult Conversations](https://github.com/UCSC-Statistics/TA-resources/wiki/Handling-Difficult-Conversations) ➔
 
 </div>
 
