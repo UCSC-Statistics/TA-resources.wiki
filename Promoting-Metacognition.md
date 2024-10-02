@@ -57,7 +57,7 @@ Examples of you can try:
 
 <div align="right">
 
-### [Next: Overview: Office Hours](https://github.com/andrew-le/TA-Wiki/wiki/Overview%3A-Office-Hours) ➔
+### [Next: Overview: Office Hours](https://github.com/UCSC-Statistics/TA-resources/wiki/Overview%3A-Office-Hours) ➔
 
 </div>
 
