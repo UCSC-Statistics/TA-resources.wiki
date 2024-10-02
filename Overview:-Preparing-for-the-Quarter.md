@@ -10,7 +10,7 @@ stat-gra@ucsc.edu
 
 <div align="right">
 
-### [Next: Accepting Contract](https://github.com/andrew-le/TA-Wiki/wiki/Accepting-Contract) ➔
+### [Next: Accepting Contract](https://github.com/UCSC-Statistics/TA-resources/wiki/Accepting-Contract) ➔
 
 </div>
 
