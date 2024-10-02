@@ -23,7 +23,7 @@ Two other locations on Canvas that may contain important information about the c
 
 <div align="right">
 
-### [Next: Course Syllabus](https://github.com/andrew-le/TA-Wiki/wiki/Course-Syllabus) ➔
+### [Next: Course Syllabus](https://github.com/UCSC-Statistics/TA-resources/wiki/Course-Syllabus) ➔
 
 </div>
 
