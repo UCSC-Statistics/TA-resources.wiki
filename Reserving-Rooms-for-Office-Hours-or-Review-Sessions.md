@@ -14,7 +14,7 @@ As a TA, you have several options for reserving rooms to conduct office hours or
 
 <div align="right">
 
-### [Next: Comparing In-Person and Virtual Office Hours](https://github.com/andrew-le/TA-Wiki/wiki/Comparing-In-Person-and-Virtual-Office-Hours) ➔
+### [Next: Comparing In-Person and Virtual Office Hours](https://github.com/UCSC-Statistics/TA-resources/wiki/Comparing-In-Person-and-Virtual-Office-Hours) ➔
 
 </div>
 
