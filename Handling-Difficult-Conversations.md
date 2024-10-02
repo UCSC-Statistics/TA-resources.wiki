@@ -20,7 +20,7 @@ Overall here we recommend:
 
 <div align="right">
 
-### [Next: Campus resources](https://github.com/andrew-le/TA-Wiki/wiki/Campus-resources) ➔
+### [Next: Campus resources](https://github.com/UCSC-Statistics/TA-resources/wiki/Campus-resources) ➔
 
 </div>
 
