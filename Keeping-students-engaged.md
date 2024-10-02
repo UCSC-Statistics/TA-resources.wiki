@@ -13,7 +13,7 @@ In your sections, you will be seeing students from a variety of majors that are 
 
 <div align="right">
 
-### [Next: Ensure students stay on task](https://github.com/andrew-le/TA-Wiki/wiki/Ensure-students-stay-on-task) ➔
+### [Next: Ensure students stay on task](https://github.com/UCSC-Statistics/TA-resources/wiki/Ensure-students-stay-on-task) ➔
 
 </div>
 
