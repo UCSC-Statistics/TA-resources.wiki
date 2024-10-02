@@ -57,7 +57,7 @@ As a TA, you have the option to hold office hours in-person, virtually, or a mix
 
 <div align="right">
 
-### [Next: Classroom Media Access and Equipment Instructions](https://github.com/andrew-le/TA-Wiki/wiki/Classroom-Media-Access-and-Equipment-Instructions) ➔
+### [Next: Classroom Media Access and Equipment Instructions](https://github.com/UCSC-Statistics/TA-resources/wiki/Classroom-Media-Access-and-Equipment-Instructions) ➔
 
 </div>
 
