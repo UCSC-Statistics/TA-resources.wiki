@@ -16,7 +16,7 @@ Remind students of upcoming deadlines and any changes to any of the course sched
 
 <div align="right">
 
-### [Next: Communication Platforms](https://github.com/andrew-le/TA-Wiki/wiki/Communication-Platforms) ➔
+### [Next: Communication Platforms](https://github.com/UCSC-Statistics/TA-resources/wiki/Communication-Platforms) ➔
 
 </div>
 
