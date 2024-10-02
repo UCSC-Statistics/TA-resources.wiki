@@ -24,7 +24,7 @@ https://www.polleverywhere.com/
 
 <div align="right">
 
-### [Next: Keeping students engaged](https://github.com/andrew-le/TA-Wiki/wiki/Keeping-students-engaged) ➔
+### [Next: Keeping students engaged](https://github.com/UCSC-Statistics/TA-resources/wiki/Keeping-students-engaged) ➔
 
 </div>
 
