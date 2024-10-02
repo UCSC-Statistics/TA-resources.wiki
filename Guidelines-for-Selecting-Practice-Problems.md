@@ -45,7 +45,7 @@ To ensure you get the best results from ChatGPT, use a detailed and specific pro
 
 <div align="right">
 
-### [Next: Time Management](https://github.com/andrew-le/TA-Wiki/wiki/Time-Management) ➔
+### [Next: Time Management](https://github.com/UCSC-Statistics/TA-resources/wiki/Time-Management) ➔
 
 </div>
 
