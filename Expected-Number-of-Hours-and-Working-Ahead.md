@@ -27,7 +27,7 @@ If you feel that the work you are assigned will result in exceeding 20 hours in 
 
 <div align="right">
 
-### [Next: Familiarizing yourself with the course](https://github.com/andrew-le/TA-Wiki/wiki/Familiarizing-yourself-with-the-course) ➔
+### [Next: Familiarizing yourself with the course](https://github.com/UCSC-Statistics/TA-resources/wiki/Familiarizing-yourself-with-the-course) ➔
 
 </div>
 
