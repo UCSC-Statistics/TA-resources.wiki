@@ -20,7 +20,7 @@ Below are general tips that you can apply during the first week to start establi
 
 <div align="right">
 
-### [Next: Qualities of a Successful Learning Community](https://github.com/andrew-le/TA-Wiki/wiki/Qualities-of-a-Successful-Learning-Community) ➔
+### [Next: Qualities of a Successful Learning Community](https://github.com/UCSC-Statistics/TA-resources/wiki/Qualities-of-a-Successful-Learning-Community) ➔
 
 </div>
 
