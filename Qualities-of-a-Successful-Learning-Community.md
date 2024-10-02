@@ -25,7 +25,7 @@ To build a learning community, it is helpful to envision what a successful commu
 
 <div align="right">
 
-### [Next: Maintaining a learning community as a facilitator](https://github.com/andrew-le/TA-Wiki/wiki/Maintaining-a-learning-community-as-a-facilitator) ➔
+### [Next: Maintaining a learning community as a facilitator](https://github.com/UCSC-Statistics/TA-resources/wiki/Maintaining-a-learning-community-as-a-facilitator) ➔
 
 </div>
 
