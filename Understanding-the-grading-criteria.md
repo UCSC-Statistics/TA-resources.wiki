@@ -26,7 +26,7 @@ Grading also provides insights into students' understanding, serving as feedback
 
 <div align="right">
 
-### [Next: GradeScope and Canvas resources](https://github.com/andrew-le/TA-Wiki/wiki/GradeScope-and-Canvas-resources) ➔
+### [Next: GradeScope and Canvas resources](https://github.com/UCSC-Statistics/TA-resources/wiki/GradeScope-and-Canvas-resources) ➔
 
 </div>
 
