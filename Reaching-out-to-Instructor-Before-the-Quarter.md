@@ -13,7 +13,7 @@ Note: This form needs to be completed on Docusign before your start employment a
 
 <div align="right">
 
-### [Next: Expected Number of Hours and Working Ahead](https://github.com/andrew-le/TA-Wiki/wiki/Expected-Number-of-Hours-and-Working-Ahead) ➔
+### [Next: Expected Number of Hours and Working Ahead](https://github.com/UCSC-Statistics/TA-resources/wiki/Expected-Number-of-Hours-and-Working-Ahead) ➔
 
 </div>
 
