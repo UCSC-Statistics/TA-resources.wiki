@@ -39,8 +39,10 @@ As of **September 2025**, Statistics TAs should request rooms **through Baskin E
 * **No rooms showing online?** Email **[[instruct@rt.soe.ucsc.edu](mailto:instruct@rt.soe.ucsc.edu)](mailto:instruct@rt.soe.ucsc.edu)** with your time window; they may have options not visible in the public portal.
 * **Urgent or complex needs?** You can also stop by **E2-298** during their posted hours and/or include urgency in your email.
 
----
+--- 
+<div align="right"> 
 
-<div align="right"> ### [Next: Comparing In-Person and Virtual Office Hours](https://github.com/UCSC-Statistics/TA-resources/wiki/Comparing-In-Person-and-Virtual-Office-Hours) ➔ </div>
+### [Next: Comparing In-Person and Virtual Office Hours](https://github.com/UCSC-Statistics/TA-resources/wiki/Comparing-In-Person-and-Virtual-Office-Hours)
 
+</div> 
 ---
