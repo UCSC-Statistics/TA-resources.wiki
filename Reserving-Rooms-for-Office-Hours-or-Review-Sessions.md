@@ -45,4 +45,3 @@ As of **September 2025**, Statistics TAs should request rooms **through Baskin E
 ### [Next: Comparing In-Person and Virtual Office Hours](https://github.com/UCSC-Statistics/TA-resources/wiki/Comparing-In-Person-and-Virtual-Office-Hours)
 
 </div> 
----
