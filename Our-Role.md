@@ -5,7 +5,7 @@ Here you can read more about the challenges of teaching statistical reasoning: [
 
 In this age of technology and abundance of data, statistical literacy is more important than ever. Through your teaching, you can make a positive impact to the students by instilling these skills which will help impact future generations. Becoming an effective TA requires care, effective management, clear communication skills, and the passion to share knowledge.  You’ll find that these same qualities will be helpful for: 
 
-### I. Professional Development
+### I. Professional Development 0
 Being a TA enhances your teaching, communication, leadership, and time management skills. This role builds a valuable skill set for both academic and non-academic careers, preparing you for future professional opportunities.
 
 ### II. Identity as a Graduate Student
