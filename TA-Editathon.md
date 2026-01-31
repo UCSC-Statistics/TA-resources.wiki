@@ -1,7 +1,16 @@
 # Wiki Editathon Agenda
 
-Welcome to the TA Editathon! There are multiple ways to contribute. You only need to do at least one to be eligible for a prize, but it must be substantiave.
+Welcome to the TA Editathon! There are multiple ways to contribute. You only need to complete **one substantive contribution** to be eligible for a prize.
 
+This is a working session designed to:
+- Give you time to contriute teaching materials or improvements you already have in mind 
+- surface and share effective TA priactce from across the department
+
+It's meant to be a fun and casual! Focus on making something useful and visible. 
+
+This editathon has two phases:
+- a **1-hour in-person working session** to make initial contributions
+- a **7-day follow-up window** to revise, expand, or add new content
 
 ## Ways you can contribute
 
