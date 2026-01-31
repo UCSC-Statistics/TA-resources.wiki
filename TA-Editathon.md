@@ -7,7 +7,7 @@ Welcome to the TA Editathon! There are multiple ways to contribute. You only nee
 
 ## 1. Add content (teaching materials and resources)
 Add teaching materials **directly through Github**
-Do not set files by e-mail, or Google Drive.
+Do not send files by e-mail, or Google Drive.
 
 
 Valid contributions include:
@@ -15,8 +15,8 @@ Valid contributions include:
 - Links to external teaching websites or tools
 - Example code or templates (like RShiny apps)
 
-** All materials must live in the Github Repo or wiki.**
-- For every uploaded file or link, add or update a **wiki page** describing the material
+**All materials must live in the Github Repo or wiki.**
+- For every uploaded file or link, add a .readme file describing the material
 
 Documentation must clearly state:
 - what the material is
