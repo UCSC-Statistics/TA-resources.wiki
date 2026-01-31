@@ -75,10 +75,6 @@ Each qualifying contribution is evaluated on the following criteria:
 - Does it explain when and how the material should be used?
 - Are examples, setups, or caveats provided where relevant?
 
-### 3. Effort
-- Is the contribution concrete and actionable?
-- Does it go beyond surface-level edits or contributions?
-
 ### Evaluation Process
 - Contributions are reviewed after the 7-day editing window closes
 - Maintainers of the wiki (Marcela, Antonio, and Andrew) will rank contributions relative to scope and effort
