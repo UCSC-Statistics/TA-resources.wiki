@@ -21,7 +21,7 @@ This is dependent on the amount of familiarity that you have with a class. In a 
 ### Tracking Hours
 No time card is required for you to submit as a TA. However, it is important to track any time you spend as a TA to ensure that you do not work over the limit of 20 hours per week. This information could also help the instructor divide responsibilities fairly among the teaching team as well. [Add details about what to do if hours are exceeded?]
 
-If you feel that the work you are assigned will result in exceeding 20 hours in a week, make sure that you reach out to your instructor. You can reach out to other TA’s to discuss this as well.
+If you feel that the work you are assigned will result in exceeding 20 hours in a week, make sure that you reach out to your instructor. You can reach out to other TAs to discuss this as well.
 
 ---
 
