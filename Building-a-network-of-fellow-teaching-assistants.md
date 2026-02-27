@@ -1,4 +1,4 @@
-Building a strong network of fellow TA’s is essential for sharing experiences, resources, and support. 
+Building a strong network of fellow TAs is essential for sharing experiences, resources, and support. 
 
 Here is a link to the Engineering Teaching Community website. We highly recommend you explore it! They hold events often. 
 
