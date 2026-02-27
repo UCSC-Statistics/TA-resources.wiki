@@ -3,11 +3,11 @@ In your sections, you will be seeing students from a variety of majors that are 
 * **Motivation behind learning**
   * Students learn a lot better and stay engaged when they are able to understand why they are learning what they are learning. 
   * Try to always explain how the material connects to previous or future concepts. If they are aware that it will be a persisting concept through the course, that can help with being engaged.
-  * If a problem or concept is an important learning outcome for a quiz or exam, consider mentioning this to students (assuming this is allowed by your instructor)
+  * If a problem or concept is an important learning outcome for a quiz or exam, consider mentioning this to students (assuming this is allowed by your instructor).
 * **Applications to real-life**
   * Statistics is used everywhere! Use this to your advantage by connecting the concepts to real-life applications. 
-  * It’s difficult for students  to become engaged when they feel they are just learning something for the sake of it. Show them how these concepts can be applied towards their major. 
-  * Explain how statistics is useful for them beyond the course and how it can be used to understand data and make better decisions. 
+  * It’s difficult for students to become engaged when they feel they are just learning something for the sake of it. Show them how these concepts can be applied towards their major.
+  * Explain how statistics is useful for them beyond the course and how it can be used to understand data and make better decisions.
 
 ---
 
