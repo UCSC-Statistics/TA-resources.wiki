@@ -1,12 +1,12 @@
 ## Utilizing Zoom
 
-For a more in depth tutorial on how to use zoom, please check the following links:
+For a more in depth tutorial on how to use Zoom, please check the following links:
 * https://its.ucsc.edu/zoom/index.html
 * https://sites.google.com/ucsc.edu/campusresources/zoom
 
-Many TA’s and instructors utilize Zoom to conduct office hours for it’s accessibility. Its a convenient option especially for students who have a more difficult time being on campus. Here is a guide to setting up your Zoom meeting.
+Many TAs and instructors utilize Zoom to conduct office hours for its accessibility. It's a convenient option, especially for students who have a more difficult time being on campus. Here is a guide to setting up your Zoom meeting.
 
-1. Navigate to the “Zoom” tab on Canvas. Make sure that the instructor for the course has it enabled.  Then click on “Schedule a New Meeting”
+1. Navigate to the “Zoom” tab on Canvas. Make sure that the instructor for the course has it enabled.  Then click on “Schedule a New Meeting”.
 
 ![Screenshot from 2024-09-20 17-49-51](https://github.com/user-attachments/assets/dbb60b43-8979-4d76-8012-16d3b67e1769)
 
@@ -25,19 +25,19 @@ You can register Zoom meetings weekly on the same days by  clicking on the “Re
 
 The other settings further down the page control security and various meeting options. Any time you schedule a Zoom meeting, you should ensure that the “Only authenticates users can join meetings” is enabled to safeguard against any people outside of UCSC joining your meeting. 
 
-## Connecting your IPad
+## Connecting your iPad
 
 On Zoom, it is important to provide an experience that can match writing on a whiteboard in a physical office.
 
 One seamless way that this can be emulated is by connecting to your iPad if you have one.
 
-You can start connecting your iPad by selecting the “share screen” option and then choosing to share by airplay or through a USB cable. 
+You can start connecting your iPad by selecting the “Share Screen” option and then choosing to share by airplay or through a USB cable. 
 
 ![Screenshot from 2024-09-20 17-52-18](https://github.com/user-attachments/assets/5ae6ecf1-5838-4875-9724-11887e67f1a8)
 
-From there, your iPad will effectively be a whiteboard that you can write on and will show what you are doing in real time. 
+From there, your iPad will effectively be a whiteboard that you can write on and show what you are doing in real time. 
 
-The textbook and problems from Canvas can be displayed through the screen sharing function enhancing student support
+The textbook and problems from Canvas can be displayed through the screen sharing function.
 
 
 ---
