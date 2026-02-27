@@ -3,7 +3,7 @@ A learning community cannot be established instantly but is fostered and grown e
 Below are general tips that you can apply during the first week to start establishing rapport with your students and build a learning community.
 
 * **Introduce yourself**
-  * Take some time to introduce yourself and share some of your interests, hobbies, goals, etc. Becoming personable can help students feel more comfortable and open to you. 
+  * Take some time to introduce yourself and share some of your interests, hobbies, goals, etc. Becoming personable can help students feel more comfortable and open up to you. 
   * It’s difficult to build a learning community when students do not know each other. 
 * **Allow students to get to know each other**
   * Allowing students to meet each other on the first day is a great way to build a strong bond in the classroom. 
@@ -14,7 +14,7 @@ Below are general tips that you can apply during the first week to start establi
 * **Go over expectations**
   * In order for any community to thrive, it is important for every member to understand and follow expectations.
   * A set of expectations should be clearly outlined so that students understand how to gain the most out of discussion sections.
-  * It’s much easier for students to follow expectations when it is established early on. 
+  * It’s much easier for students to follow expectations when they are established early on. 
 
 ---
 
