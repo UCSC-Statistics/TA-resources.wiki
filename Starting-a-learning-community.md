@@ -10,7 +10,7 @@ Below are general tips that you can apply during the first week to start establi
   * Construct fun activities or create conversations that will help students get to know each other. 
 * **Show that you care about students**
   * Feeling invested in learning is much easier when an instructor cares about your success. Communicate to students you are here to help support their learning and that you understand how important these classes are for them.
-  * Ways to show that you care about students is calling them by their name, being attentive to their questions, and honest and open 
+  * Ways to show that you care about students is calling them by their name, being attentive to their questions, and honest and open. 
 * **Go over expectations**
   * In order for any community to thrive, it is important for every member to understand and follow expectations.
   * A set of expectations should be clearly outlined so that students understand how to gain the most out of discussion sections.
