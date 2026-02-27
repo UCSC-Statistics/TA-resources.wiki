@@ -17,7 +17,7 @@ An example of what the form looks like is provided below:
 
 You can officially accept an assigned TA position by responding "yes" to the e-mail. Make sure that the instructor is included in the response so that they are aware you accepted the offer. 
 
-**Note:** only one assignment is given and you are not allowed to decline the appointment in favor of an alternative (with the exception of an extenuating circumstance).
+**Note:** Only one assignment is given and you are not allowed to decline the appointment in favor of an alternative (with the exception of an extenuating circumstance).
 
 ---
 
