@@ -1,7 +1,7 @@
 
 # Reserving Rooms for Office Hours or Review Sessions 
 
-As of **September 2025**, Statistics TAs should request rooms **through Baskin Engineering (BE) Instructional Support**. Please **do not contact the Registrar’s Classroom Scheduling directly**—the BE team coordinates with them when needed.
+As of **September 2025**, Statistics TAs should request rooms **through Baskin Engineering (BE)**. Please **do not contact the Registrar’s Classroom Scheduling directly**—the BE team coordinates with them when needed.
 
 ## Options
 
@@ -9,13 +9,20 @@ As of **September 2025**, Statistics TAs should request rooms **through Baskin E
 
   * You may hold office hours in your assigned office when appropriate.
 
-* **Reserve a Room via BE Instructional Support (recommended)**
+* **Reserve a Room via the BE TA Office Hours Request Form (recommended)**
+
+  * Start here: https://grad.engineering.ucsc.edu/ta/ta-office-hours/
+  * Review the room calendars (BE-151, BE-153A, E2-370, E2-470, E2-570).
+  * Submit the **TA Office Hours Request Form** on that page.
+  * You can generally request **one room/time at a time**. If a slot is unavailable, resubmit with a new time.
+
+> **Tip:** Earlier requests get better options. For recurring weekly reviews, send your request **before the first week you want to start**.
+
+* **Fallback: BE Instructional Support (if the form does not work or you need a special case)**
 
   * Email: **[[instruct@rt.soe.ucsc.edu](mailto:instruct@rt.soe.ucsc.edu)](mailto:instruct@rt.soe.ucsc.edu)**
   * Office (walk-in, if needed): **Engineering 2 (E2), Room 298**
-  * The BE team will identify suitable rooms (including non-Stat spaces) and, when necessary, work with the Registrar on general classrooms.
-
-> **Tip:** Earlier requests get better options. For recurring weekly reviews, send your request **before the first week you want to start**.
+  * The BE team can help identify suitable rooms (including non-Stat spaces) and coordinate with the Registrar when needed.
 
 ## What to Include in Your Email (Checklist)
 
