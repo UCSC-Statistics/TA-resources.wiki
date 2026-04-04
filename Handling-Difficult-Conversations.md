@@ -7,6 +7,25 @@ These situations can be difficult to handle because there may not be a clear app
 
 However, keep in mind that when you’re having these difficult conversations that you can only support students within your role and boundaries as a TA. Anything that involves changing aspects of the course, making accommodations, etc. are ultimately up to the instructor. Students should reach out to the instructor for any accommodations outside of your control. You can also relay any general feedback and concerns from students to the instructor and let students know about this to show that you’re actively supporting them. Lastly if the difficult situation involves a student violating any course guidelines you will want to refer to this.
 
+### Responsible Employee Reporting (SVSH)
+As employees, TAs may be designated as **responsible employees** for reporting sexual harassment, sexual assault, relationship violence, or stalking (SVSH). If a student discloses SVSH:
+
+* **Report promptly** to the UCSC Title IX Office.
+* **Do not promise confidentiality**. Let the student know you are required to report.
+* **Do not investigate**. Your role is to support and report; Title IX determines next steps.
+* **Immediate danger:** Call 911.
+
+**How to report:** Use the Title IX online reporting form or call the Title IX Office at (831) 459-2462.  
+https://titleix.ucsc.edu/responsible-employee-reporting/
+
+**Suggested disclosure language (short):**  
+“I want to support you, and I’m required to report SVSH to Title IX so they can offer resources and options.”
+
+**Confidential support options:**  
+CARE Advocates: https://care.ucsc.edu/  
+Counseling & Psychological Services (CAPS): https://caps.ucsc.edu/  
+Employee Assistance Program (EAP) for employees: https://shr.ucsc.edu/benefits/eap/
+
 Overall here we recommend:
 
 1. First listen to what is being said in the conversation and acknowledge any concerns.
@@ -25,5 +44,4 @@ Overall here we recommend:
 </div>
 
 ---
-
 
