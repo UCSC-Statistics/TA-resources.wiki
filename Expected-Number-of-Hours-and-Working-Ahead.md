@@ -23,11 +23,13 @@ No time card is required for you to submit as a TA. However, it is important to 
 
 If you feel that the work you are assigned will result in exceeding 20 hours in a week, make sure that you reach out to your instructor. You can reach out to other TAs to discuss this as well.
 
+If you are a supervisor or time approver, see: https://github.com/UCSC-Statistics/TA-resources/wiki/Approving-Hours-in-CruzPay
+
 ---
 
 <div align="right">
 
-### [Next: Familiarizing yourself with the course](https://github.com/UCSC-Statistics/TA-resources/wiki/Familiarizing-yourself-with-the-course) ➔
+### [Next: Approving Hours in CruzPay](https://github.com/UCSC-Statistics/TA-resources/wiki/Approving-Hours-in-CruzPay) ➔
 
 </div>
 

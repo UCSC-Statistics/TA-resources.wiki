@@ -15,6 +15,7 @@ UCSC Statistics TA Wiki
 - [[Accepting Contract]]
 - [[Reaching out to Instructor Before the Quarter]]
 - [[Expected Number of Hours and Working Ahead]]
+- [[Approving Hours in CruzPay]]
 - [[Familiarizing yourself with the course]]
 
 
@@ -80,7 +81,6 @@ UCSC Statistics TA Wiki
 
 ### How to update this manual
 - [[How to update this manual]]
-
 
 
 
